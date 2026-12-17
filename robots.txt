@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexustecnologiaeinovacao.com.br/sitemap.xml

@@ -14,12 +14,35 @@ const MIME_TYPES = {
   '.jpg': 'image/jpeg',
   '.ico': 'image/x-icon',
   '.svg': 'image/svg+xml',
+  '.xml': 'application/xml',
+  '.txt': 'text/plain',
   '.mp4': 'video/mp4',
   '.webm': 'video/webm'
 };
 
 const server = http.createServer((req, res) => {
-  let reqUrl = decodeURIComponent(req.url.split('?')[0]);
+  const [rawPath, rawQuery] = req.url.split('?');
+  let reqUrl = decodeURIComponent(rawPath);
+
+  // Redirecionamento 301 de URLs com .html para URLs limpas
+  if (req.method === 'GET' || req.method === 'HEAD') {
+    const querySuffix = rawQuery ? `?${rawQuery}` : '';
+    if (reqUrl === '/index.html') {
+      res.writeHead(301, { Location: `/${querySuffix}` });
+      res.end();
+      return;
+    }
+    if (reqUrl.endsWith('.html')) {
+      const cleanPath = reqUrl.slice(0, -5);
+      const targetHtml = path.join(PUBLIC_DIR, reqUrl);
+      if (fs.existsSync(targetHtml)) {
+        res.writeHead(301, { Location: `${cleanPath}${querySuffix}` });
+        res.end();
+        return;
+      }
+    }
+  }
+
   if (reqUrl === '/') reqUrl = '/index.html';
 
   let filePath = path.join(PUBLIC_DIR, reqUrl);
