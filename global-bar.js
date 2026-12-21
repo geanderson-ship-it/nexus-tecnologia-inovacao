@@ -261,10 +261,14 @@
     mastheadTitle.classList.add('notranslate');
   }
 
+  var masthead = document.getElementById('masthead-brand');
   var headerRow = document.querySelector('header > div');
-  if (headerRow) {
+  var targetHost = masthead || headerRow;
+  if (targetHost) {
     var wrap = document.createElement('div');
-    wrap.className = 'relative shrink-0 notranslate';
+    wrap.className = masthead
+      ? 'absolute top-4 right-4 sm:top-6 sm:right-8 z-30 notranslate'
+      : 'relative shrink-0 notranslate';
     wrap.setAttribute('translate', 'no');
 
     var btn = document.createElement('button');
@@ -313,7 +317,7 @@
 
     wrap.appendChild(btn);
     document.body.appendChild(menu);
-    headerRow.appendChild(wrap);
+    targetHost.appendChild(wrap);
   }
 
   // Motor Google Translate oculto para os 8 idiomas
