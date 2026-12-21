@@ -165,14 +165,19 @@
     '@keyframes nexusTecMarqueeRtl{0%{transform:translateX(0%)}100%{transform:translateX(-50%)}}' +
     '.nexus-tec-marquee-track{display:flex;width:max-content;animation:nexusTecMarqueeRtl 75s linear infinite}' +
     '.nexus-tec-marquee-wrapper:hover .nexus-tec-marquee-track{animation-play-state:paused}' +
-    '@media(prefers-reduced-motion:reduce){.nexus-tec-marquee-track{animation:none}}';
+    '@media(prefers-reduced-motion:reduce){.nexus-tec-marquee-track{animation:none}}' +
+    '.goog-te-banner-frame.skiptranslate,.goog-te-gadget-simple,iframe.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}' +
+    'body{top:0!important;position:static!important}' +
+    '.skiptranslate{font-size:0!important}';
   document.head.appendChild(style);
 
+  var noTransStates = { rs:1, sc:1, pr:1, sp:1, rj:1, es_br:1, ba:1, se:1, al:1, pe_br:1, fn:1, pb:1, rn:1, mg:1, go:1, mt:1, ms:1 };
   var items = presencaGlobal.concat(presencaGlobal).map(function (item) {
+    var nt = noTransStates[item.visual] ? ' notranslate" translate="no' : '';
     return (
       '<div class="inline-flex items-center gap-2.5 px-4 py-2 mx-1.5 rounded-full border border-amber-400/50 bg-black/95 shadow-[0_4px_18px_rgba(0,0,0,0.75)] text-left shrink-0 cursor-default">' +
         getBadgeSvg(item.visual) +
-        '<span class="text-xs font-bold uppercase tracking-wider text-amber-50 whitespace-nowrap">' +
+        '<span class="text-xs font-bold uppercase tracking-wider text-amber-50 whitespace-nowrap' + nt + '">' +
           item.label +
         '</span>' +
       '</div>'
@@ -193,7 +198,7 @@
             '</div>' +
           '</div>' +
           '<p class="relative z-10 text-sm sm:text-base md:text-lg text-amber-50/95 leading-relaxed font-medium max-w-5xl mx-auto text-center">' +
-            'A <strong class="font-bold text-amber-300">Nexus Tecnologia e Inovação</strong> entrega software soberano, inteligência artificial humanizada e automação corporativa com alcance internacional — operando como braço tecnológico oficial da <strong class="font-bold text-amber-200">Nexus Holding Group</strong>.' +
+            'A <strong translate="no" class="notranslate font-bold text-amber-300">Nexus Tecnologia e Inovação</strong> entrega software soberano, inteligência artificial humanizada e automação corporativa com alcance internacional — operando como braço tecnológico oficial da <strong translate="no" class="notranslate font-bold text-amber-200">Nexus Holding Group</strong>.' +
           '</p>' +
           '<div class="relative z-10 flex flex-wrap items-center justify-center gap-3 md:gap-4 text-xs sm:text-sm md:text-base font-extrabold uppercase tracking-wider pt-1">' +
             '<span class="px-4 py-2 rounded-xl bg-black/80 border border-amber-400/45 text-amber-200 shadow-[0_4px_18px_rgba(0,0,0,0.6)]">15+ Estados</span>' +
@@ -209,4 +214,129 @@
       '</div>' +
       '<div class="w-full h-px bg-gradient-to-r from-transparent via-amber-400/45 to-transparent mt-5"></div>' +
     '</section>';
+
+  // === SELETOR DE 8 IDIOMAS NO TOPO (NEXUS TECNOLOGIA & INOVAÇÃO) ===
+  var langs = [
+    { g: 'pt', short: 'PT', name: 'Português', sub: 'Brasil', flag: 'br' },
+    { g: 'en', short: 'EN', name: 'English', sub: 'United States', flag: 'us' },
+    { g: 'es', short: 'ES', name: 'Español', sub: 'España', flag: 'es' },
+    { g: 'de', short: 'DE', name: 'Deutsch', sub: 'Deutschland', flag: 'de' },
+    { g: 'fr', short: 'FR', name: 'Français', sub: 'France', flag: 'fr' },
+    { g: 'ja', short: 'JA', name: '日本語', sub: '日本', flag: 'jp' },
+    { g: 'zh-CN', short: 'CN', name: '简体中文', sub: '中国', flag: 'cn' },
+    { g: 'ar', short: 'AR', name: 'العربية', sub: 'دبي', flag: 'ae' }
+  ];
+
+  function getSavedLang() {
+    var m = document.cookie.match(/(?:^|;\s*)googtrans=\/pt\/([^;]+)/);
+    if (m && m[1]) return m[1];
+    try { return localStorage.getItem('nexus_tech_lang') || 'pt'; } catch (e) { return 'pt'; }
+  }
+
+  function applyLang(gCode) {
+    try { localStorage.setItem('nexus_tech_lang', gCode); } catch (e) {}
+    var domain = window.location.hostname;
+    if (gCode === 'pt') {
+      document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/';
+      if (domain.indexOf('.') !== -1 && domain.indexOf('localhost') === -1) {
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=.' + domain;
+      }
+    } else {
+      document.cookie = 'googtrans=/pt/' + gCode + '; path=/';
+      if (domain.indexOf('.') !== -1 && domain.indexOf('localhost') === -1) {
+        document.cookie = 'googtrans=/pt/' + gCode + '; path=/; domain=.' + domain;
+      }
+    }
+    window.location.reload();
+  }
+
+  var activeCode = getSavedLang();
+  var activeLang = langs.find(function (l) { return l.g === activeCode; }) || langs[0];
+  document.documentElement.dir = activeCode === 'ar' ? 'rtl' : 'ltr';
+
+  // Protege marca no masthead contra tradução automática
+  var mastheadTitle = document.querySelector('#masthead-brand h1');
+  if (mastheadTitle) {
+    mastheadTitle.setAttribute('translate', 'no');
+    mastheadTitle.classList.add('notranslate');
+  }
+
+  var headerRow = document.querySelector('header > div');
+  if (headerRow) {
+    var wrap = document.createElement('div');
+    wrap.className = 'relative shrink-0 notranslate';
+    wrap.setAttribute('translate', 'no');
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'flex items-center gap-2 px-2.5 h-10 rounded-xl border border-amber-500/45 bg-black/85 hover:bg-amber-500/15 hover:border-amber-400 transition-colors text-white shadow-[0_0_15px_rgba(245,158,11,0.2)]';
+    btn.innerHTML =
+      '<img src="https://flagcdn.com/w20/' + activeLang.flag + '.png" width="20" height="15" alt="' + activeLang.short + '" class="rounded-sm object-cover" />' +
+      '<span class="text-xs font-extrabold uppercase tracking-wider">' + activeLang.short + '</span>' +
+      '<svg class="w-3.5 h-3.5 text-amber-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>';
+
+    var menu = document.createElement('div');
+    menu.className = 'hidden fixed right-4 sm:right-6 mt-2 w-48 rounded-xl border border-amber-500/45 bg-zinc-950/95 backdrop-blur-xl shadow-[0_12px_40px_rgba(0,0,0,0.9)] py-1.5 z-[9999]';
+    menu.style.top = 'auto';
+
+    langs.forEach(function (l) {
+      var itemBtn = document.createElement('button');
+      itemBtn.type = 'button';
+      var isAct = l.g === activeLang.g;
+      itemBtn.className = 'w-full flex items-center gap-3 px-3 py-2 text-left transition-colors ' + (isAct ? 'bg-amber-500/20 text-amber-300' : 'text-white hover:bg-amber-500/10');
+      itemBtn.innerHTML =
+        '<img src="https://flagcdn.com/w20/' + l.flag + '.png" width="20" height="15" alt="' + l.short + '" class="rounded-sm object-cover shrink-0" />' +
+        '<div class="flex flex-col leading-tight">' +
+          '<span class="text-sm font-semibold">' + l.name + '</span>' +
+          '<span class="text-[10px] text-zinc-400 uppercase tracking-wider">' + l.sub + '</span>' +
+        '</div>';
+      itemBtn.addEventListener('click', function () {
+        menu.classList.add('hidden');
+        applyLang(l.g);
+      });
+      menu.appendChild(itemBtn);
+    });
+
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var rect = btn.getBoundingClientRect();
+      menu.style.top = (rect.bottom + 6) + 'px';
+      menu.style.right = Math.max(12, window.innerWidth - rect.right) + 'px';
+      menu.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!wrap.contains(e.target) && !menu.contains(e.target)) {
+        menu.classList.add('hidden');
+      }
+    });
+
+    wrap.appendChild(btn);
+    document.body.appendChild(menu);
+    headerRow.appendChild(wrap);
+  }
+
+  // Motor Google Translate oculto para os 8 idiomas
+  if (!document.getElementById('google_translate_element')) {
+    var gtDiv = document.createElement('div');
+    gtDiv.id = 'google_translate_element';
+    gtDiv.style.display = 'none';
+    document.body.appendChild(gtDiv);
+  }
+  window.nexusTechGoogleTranslateInit = function () {
+    if (window.google && window.google.translate) {
+      new window.google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es,de,fr,ja,zh-CN,ar',
+        layout: window.google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  };
+  if (!document.getElementById('nexus-gt-script')) {
+    var s = document.createElement('script');
+    s.id = 'nexus-gt-script';
+    s.src = 'https://translate.google.com/translate_a/element.js?cb=nexusTechGoogleTranslateInit';
+    s.async = true;
+    document.body.appendChild(s);
+  }
 })();
