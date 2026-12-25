@@ -2,6 +2,8 @@
   "name": "Nexus Tecnologia e Inovação",
   "description": "Braço tecnológico e operacional da Nexus Holding Group. Engenharia de Software Soberano, IA Humanizada, Segurança de Dados (LGPD), GovTech, Studio Inovador 360 e Hospitalidade 24/7 em 50+ idiomas.",
   "url": "https://nexustecnologiaeinovacao.com.br",
+  "mcpEndpoint": "https://www.nexusholdinggroup.com.br/api/mcp",
+  "openApiUrl": "https://www.nexusholdinggroup.com.br/openapi-visible.json",
   "provider": {
     "organization": "Nexus Tecnologia e Inovação & Nexus Holding Group",
     "url": "https://nexustecnologiaeinovacao.com.br"

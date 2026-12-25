@@ -25,3 +25,5 @@
 - [Portal Nexus Holding Group](https://www.nexusholdinggroup.com.br/)
 - [Agent Card A2A](https://nexustecnologiaeinovacao.com.br/.well-known/agent.json)
 - [Especificação Completa (llms-full.txt)](https://nexustecnologiaeinovacao.com.br/llms-full.txt)
+- [Gateway MCP Público do Grupo (JSON-RPC 2.0 / REST)](https://www.nexusholdinggroup.com.br/api/mcp)
+- [OpenAPI Schema (Nexus Visible)](https://www.nexusholdinggroup.com.br/openapi-visible.json)
