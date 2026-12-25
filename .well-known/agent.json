@@ -1,0 +1,42 @@
+{
+  "name": "Nexus Tecnologia e Inovação",
+  "description": "Braço tecnológico e operacional da Nexus Holding Group. Engenharia de Software Soberano, IA Humanizada, Segurança de Dados (LGPD), GovTech, Studio Inovador 360 e Hospitalidade 24/7 em 50+ idiomas.",
+  "url": "https://nexustecnologiaeinovacao.com.br",
+  "provider": {
+    "organization": "Nexus Tecnologia e Inovação & Nexus Holding Group",
+    "url": "https://nexustecnologiaeinovacao.com.br"
+  },
+  "version": "1.0.0",
+  "documentationUrl": "https://nexustecnologiaeinovacao.com.br/llms-full.txt",
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/plain", "application/json"],
+  "skills": [
+    {
+      "id": "nexus-visible-geo-a2a",
+      "name": "Nexus Visible (GEO & A2A/MCP)",
+      "description": "Visibilidade e interoperabilidade para que ChatGPT, Claude, Gemini e Perplexity leiam e indiquem empresas com dados oficiais e links diretos.",
+      "tags": ["GEO", "llms.txt", "MCP", "A2A", "AI-Readiness"]
+    },
+    {
+      "id": "nexus-sovereign-lgpd",
+      "name": "Segurança Soberana & LGPD",
+      "description": "Arquitetura Zero Inbound, TLS 1.3, AES-256 na AWS, Session Wipe e não-treinamento público.",
+      "tags": ["LGPD", "Zero Inbound", "TLS 1.3", "AES-256"]
+    },
+    {
+      "id": "nexus-hospitality-govtech",
+      "name": "Hospitalidade & GovTech 24/7",
+      "description": "Concierge Virtual, Embaixadora Virtual, Studio Inovador 360, Vitrine Inovadora e Síndico Virtual.",
+      "tags": ["Hospitality", "GovTech", "Studio 360", "Vitrine Inovadora"]
+    }
+  ],
+  "contact": {
+    "email": "geanderson@nexusholdinggroup.com.br",
+    "whatsapp": "+55 51 99979-9582"
+  }
+}

@@ -1,5 +1,5 @@
 # Nexus Tecnologia e Inovação — Empresa Brasileira do Grupo Nexus Holding Group
-# Site oficial indexável pelos robôs do Google e mecanismos de busca globais
+# Site oficial indexável pelos robôs do Google, mecanismos de busca e IAs generativas
 
 User-agent: Googlebot
 Allow: /
@@ -7,7 +7,30 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
+User-agent: Google-Extended
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: *
 Allow: /
+
+# AI Discovery (Nexus Visible)
+# https://nexustecnologiaeinovacao.com.br/llms.txt
+# https://nexustecnologiaeinovacao.com.br/llms-full.txt
+# https://nexustecnologiaeinovacao.com.br/.well-known/agent.json
 
 Sitemap: https://nexustecnologiaeinovacao.com.br/sitemap.xml

@@ -1,0 +1,27 @@
+# Nexus Tecnologia e Inovação & Nexus Holding Group
+
+> Braço tecnológico e operacional da Nexus Holding Group. Engenharia de Software Soberano, Inteligência Artificial Humanizada, Segurança de Dados (LGPD), GovTech e Hospitalidade 24/7 em 50+ idiomas.
+
+## Identidade Institucional & Credenciais
+- **Nexus Tecnologia e Inovação** — CNPJ: 69.042.151/0001-09 (Mato Leitão/RS, Brasil) | Site: https://nexustecnologiaeinovacao.com.br
+- **Nexus Holding Group** — CNPJ: 62.938.531/0001-87 (Mato Leitão/RS, Brasil) | Site: https://www.nexusholdinggroup.com.br
+- **Liderança:** Geanderson Leandro Schuh (Founder & CEO) e Ivoni Severo Schuh (Founder & COO)
+- **Contato Oficial:** geanderson@nexusholdinggroup.com.br | WhatsApp Executivo: +55 51 99979-9582
+- **Registros Oficiais Internacionais:** RUPE Uruguai (`BRA62938531000187`), MINTUR (Uruguai), COMPR.AR (Argentina), ICT (Costa Rica), DET (Dubai) e DCT (Abu Dhabi).
+
+## Segurança de Dados, Soberania & LGPD (Lei 13.709/2018)
+- **Arquitetura Zero Inbound:** Nenhuma porta interna exposta; tráfego protegido com TLS 1.3 e AES-256 na AWS.
+- **Session Wipe & Não-Treinamento Público:** Dados corporativos, governamentais e de hóspedes não são utilizados para treinar modelos públicos de terceiros.
+
+## Portfólio de Soluções
+- **Nexus Visible™ (GEO + A2A/MCP):** Visibilidade e interoperabilidade para que ChatGPT, Claude, Gemini e Perplexity leiam e indiquem empresas, hotéis e instituições com dados oficiais e links diretos (0% OTA).
+- **Concierge Virtual & Nexus Hospitality Suite:** Atendimento poliglota 24/7 (50+ idiomas) para hotéis e resorts, integrado a motores de reserva (`Omnibees`, `Desbravador`) e PMS (`Opera`, `Desbravador`, `Totvs`).
+- **Embaixadora Virtual (GovTech) & Nexus Rotas:** Atendimento oficial Turnkey para prefeituras, governos e turismo público.
+- **Studio Inovador 360:** Personalização visual 360° com IA para Moda & Estilo (`Inova Moda 360`), Automotivo, Obras, Móveis e Hospitality.
+- **Vitrine Inovadora, Síndico Virtual & Nexus Health:** Soluções sob medida para varejo, condomínios e saúde.
+
+## Links Estruturados & Descoberta para Agentes
+- [Portal Nexus Tecnologia e Inovação](https://nexustecnologiaeinovacao.com.br/)
+- [Portal Nexus Holding Group](https://www.nexusholdinggroup.com.br/)
+- [Agent Card A2A](https://nexustecnologiaeinovacao.com.br/.well-known/agent.json)
+- [Especificação Completa (llms-full.txt)](https://nexustecnologiaeinovacao.com.br/llms-full.txt)
