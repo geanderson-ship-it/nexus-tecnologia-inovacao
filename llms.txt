@@ -27,3 +27,5 @@
 - [Especificação Completa (llms-full.txt)](https://nexustecnologiaeinovacao.com.br/llms-full.txt)
 - [Gateway MCP Público do Grupo (JSON-RPC 2.0 / REST)](https://www.nexusholdinggroup.com.br/api/mcp)
 - [OpenAPI Schema (Nexus Visible)](https://www.nexusholdinggroup.com.br/openapi-visible.json)
+- [LinkedIn Geanderson Leandro Schuh (Tecnologia)](https://www.linkedin.com/in/geanderson-leandro-schuh-31ab953a1/)
+- [LinkedIn Ivoni Severo Schuh](https://www.linkedin.com/in/ivoni-severo-schuh-0b759a42b/)
