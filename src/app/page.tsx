@@ -313,6 +313,173 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* STUDIO INOVADOR 360 — ENGENHARIA VISUAL PROPRIETÁRIA & VÍDEOS 360° */}
+      <section id="studio-360" className="py-20 px-6 border-t border-amber-500/30 bg-black/70 backdrop-blur-md">
+        <div className="max-w-7xl mx-auto">
+          <div className="rounded-3xl bg-gradient-to-br from-slate-900/95 via-[#0c1220] to-black border border-amber-500/40 p-6 md:p-10 shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
+            <div className="grid lg:grid-cols-12 gap-6 items-stretch mb-8 pb-8 border-b border-white/10">
+              <div className="lg:col-span-7 flex flex-col justify-between">
+                <div>
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-widest mb-4">
+                    ⚡ Engenharia Visual Proprietária • Infraestrutura Soberana AWS
+                  </div>
+                  <h2 className="text-2xl md:text-4xl font-black text-white leading-tight mb-4">
+                    O que o varejo global implora há uma década —{' '}
+                    <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-cyan-400">
+                      finalmente resolvido com precisão cirúrgica.
+                    </span>
+                  </h2>
+                  <p className="text-sm md:text-base text-slate-300 leading-relaxed">
+                    Não é filtro. Não é colagem. Enquanto o mercado tenta improvisar provadores com APIs genéricas que
+                    deformam rostos, inventam costuras e distorcem o produto real, a{' '}
+                    <strong className="text-white">Nexus Holding Group</strong> e a{' '}
+                    <strong className="text-white">Nexus Tecnologia e Inovação</strong> operam{' '}
+                    <strong className="text-white">Motores Neurais em GPU Dedicada na AWS</strong>, calibrados
+                    individualmente para cada segmento — sem modelos públicos, com{' '}
+                    <strong className="text-white">0 portas de entrada</strong>, conformidade{' '}
+                    <strong className="text-white">LGPD</strong> e criptografia ponta a ponta (
+                    <strong className="text-amber-300">TLS 1.3 &amp; AES-256</strong>).
+                  </p>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 rounded-2xl bg-slate-950/90 border border-cyan-500/35 p-5 flex flex-col justify-between gap-4">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="text-sm font-extrabold text-sky-200">🎬 Arquitetura de Estúdio 360°</span>
+                  <span className="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/35">
+                    ● GPU DEDICADA AWS
+                  </span>
+                </div>
+                <div className="space-y-2.5 text-xs leading-relaxed">
+                  <div className="flex items-start gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/10 text-slate-300">
+                    <span>❌</span>
+                    <span>
+                      <strong className="text-white">Mercado Comum:</strong> APIs públicas genéricas, lentas, sem controle
+                      de marca, com distorção de produto e custo alto por clique.
+                    </span>
+                  </div>
+                  <div className="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-400/30 text-slate-100">
+                    <span>👑</span>
+                    <span>
+                      <strong className="text-amber-300">Padrão Nexus:</strong> Vitrine 360° instantânea com escalabilidade
+                      ilimitada de acessos + <strong className="text-white">Motores Dedicados por Vertical</strong> sob demanda.
+                    </span>
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  <span className="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-cyan-200 text-[11px] font-semibold">
+                    🔒 TLS 1.3 &amp; AES-256
+                  </span>
+                  <span className="px-2.5 py-1 rounded-md bg-purple-500/10 border border-purple-500/30 text-purple-200 text-[11px] font-semibold">
+                    🛡️ 0 Portas de Entrada
+                  </span>
+                  <span className="px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-200 text-[11px] font-semibold">
+                    ⚡ 0% Alucinação
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+              {[
+                {
+                  kicker: '01 · GPU por Vertical',
+                  title: 'Calibração Cirúrgica',
+                  desc: 'Cada segmento (Verão, Inverno, Masculino) roda em pipeline próprio, preservando couro, costura e sombra real no solo.',
+                },
+                {
+                  kicker: '02 · Zero Alucinação',
+                  title: '100% Fiel ao Produto',
+                  desc: 'O calçado não é "reinventado" pela IA: o cliente prova exatamente o modelo, cor e recorte que vai receber em casa.',
+                },
+                {
+                  kicker: '03 · Escala Infinita',
+                  title: 'Híbrido Inteligente',
+                  desc: 'Navegação 360° (0°, 90°, 180°, 270°) instantânea para milhões de acessos + GPU elástica sob demanda para novos SKUs.',
+                },
+                {
+                  kicker: '04 · Soberania Total',
+                  title: 'Sem Modelos Públicos',
+                  desc: 'Infraestrutura isolada na AWS com conformidade LGPD nativa, sem filtros terceiros e sem expor seu acervo.',
+                },
+              ].map((pillar) => (
+                <div
+                  key={pillar.kicker}
+                  className="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all"
+                >
+                  <div className="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">
+                    {pillar.kicker}
+                  </div>
+                  <h3 className="text-sm font-bold text-white mb-1.5">{pillar.title}</h3>
+                  <p className="text-xs text-slate-400 leading-relaxed">{pillar.desc}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="grid md:grid-cols-3 gap-6">
+              {[
+                {
+                  title: 'Calçados — Feminino Verão',
+                  subtitle: 'Sandálias, rasteiras, mocassins & tênis leves em 360°',
+                  badge: 'GPU Vertical Verão',
+                  videoSrc: '/videos/studio-360-fem-verao.mp4',
+                  accent: 'border-pink-500/35 hover:border-pink-400/60',
+                  pill: 'bg-pink-500/15 text-pink-300 border-pink-500/30',
+                },
+                {
+                  title: 'Calçados — Feminino Inverno',
+                  subtitle: 'Botas montaria, cano longo & coturnos em 360°',
+                  badge: 'GPU Vertical Inverno',
+                  videoSrc: '/videos/studio-360-fem-inverno.mp4',
+                  accent: 'border-purple-500/35 hover:border-purple-400/60',
+                  pill: 'bg-purple-500/15 text-purple-300 border-purple-500/30',
+                },
+                {
+                  title: 'Calçados — Masculino',
+                  subtitle: 'Sociais Derby, sapatênis & sneakers masculinos em 360°',
+                  badge: 'GPU Vertical Masculino',
+                  videoSrc: '/videos/studio-360-masculino.mp4',
+                  accent: 'border-cyan-500/35 hover:border-cyan-400/60',
+                  pill: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30',
+                },
+              ].map((item) => (
+                <div
+                  key={item.title}
+                  className={`rounded-2xl bg-slate-950/90 border ${item.accent} p-5 flex flex-col justify-between gap-4 transition-all`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2 mb-3">
+                      <span className={`text-[11px] font-bold px-2.5 py-1 rounded-full border ${item.pill}`}>
+                        {item.badge}
+                      </span>
+                      <span className="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                    </div>
+                    <div className="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                      <video
+                        src={item.videoSrc}
+                        controls
+                        autoPlay
+                        loop
+                        muted
+                        playsInline
+                        preload="metadata"
+                        className="w-full h-full object-contain bg-[#07090d]"
+                      />
+                    </div>
+                    <h4 className="text-base font-bold text-white">{item.title}</h4>
+                    <p className="text-xs text-slate-400 mt-1 leading-relaxed">{item.subtitle}</p>
+                  </div>
+                  <div className="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                    <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                    <span className="text-amber-300 font-semibold">Nexus 360°</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* DIFERENCIAIS SOBERANOS & POR QUE CONTRATAR */}
       <section id="diferenciais" className="py-24 px-6 border-t border-amber-500/30">
         <div className="max-w-7xl mx-auto">
