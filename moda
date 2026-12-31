@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studio Inovador 360 | Hub Multivertical | Nexus Tecnologia e Inovação</title>
+  <meta name="description" content="Personalize Moda, Automotivo, Obras, Móveis e Hospitality em segundos a partir de uma única foto real com imagens de referência e comandos naturais de voz." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://nexustecnologiaeinovacao.com.br/moda" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            amber: {
+              350: '#fbbf24',
+              450: '#f59e0b',
+              550: '#d97706',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background-color: #000000;
+      min-height: 100vh;
+      color: #ffffff;
+    }
+    .amber-gradient-bg {
+      background: radial-gradient(ellipse at center, rgba(245,158,11,0.75) 0%, rgba(245,158,11,0.22) 45%, rgba(0,0,0,1) 120%);
+    }
+    .glow-amber {
+      box-shadow: 0 0 45px -10px rgba(245, 158, 11, 0.28);
+    }
+    .glow-amber-lg {
+      box-shadow: 0 0 70px -15px rgba(245, 158, 11, 0.38);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .menu-aura {
+      box-shadow: 0 0 16px -3px rgba(245, 158, 11, 0.28);
+    }
+    .menu-aura:hover {
+      box-shadow: 0 0 24px 2px rgba(245, 158, 11, 0.45);
+    }
+  </style>
+</head>
+<body class="bg-black text-white selection:bg-amber-500 selection:text-black relative overflow-x-hidden">
+
+  <div class="fixed inset-0 -z-20 bg-black pointer-events-none"></div>
+  <div class="fixed inset-0 -z-10 amber-gradient-bg pointer-events-none"></div>
+
+  <!-- MASTHEAD SOBERANO -->
+  <div id="masthead-brand" class="relative w-full border-b border-amber-500/30 bg-black/90 backdrop-blur-md py-6 sm:py-8 px-6 sm:px-10 lg:px-14 overflow-hidden text-center">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(245,158,11,0.28)_0%,transparent_70%)] pointer-events-none"></div>
+    <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber-400 to-transparent"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10 flex flex-col items-center justify-center text-center gap-3">
+      <a href="/" class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 group">
+        <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 rounded-2xl overflow-hidden border-2 border-amber-400/40 shadow-[0_0_35px_rgba(245,158,11,0.5)] group-hover:scale-105 group-hover:border-amber-300 transition-all duration-300 shrink-0">
+          <img src="/favicon.png" alt="Emblema Oficial Nexus Tecnologia" class="w-full h-full object-cover" />
+        </div>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
+          <h1 class="text-6xl sm:text-7xl md:text-8xl font-black tracking-tight text-white leading-none select-none flex items-center">
+            <span>NE</span>
+            <span class="text-transparent bg-clip-text bg-gradient-to-b from-yellow-200 via-amber-400 to-amber-600 drop-shadow-[0_0_35px_rgba(245,158,11,0.9)]">X</span>
+            <span>US</span>
+          </h1>
+          <div class="hidden sm:block w-[3px] h-16 sm:h-20 md:h-24 bg-gradient-to-b from-amber-400 via-amber-500/80 to-transparent rounded-full"></div>
+          <div class="flex flex-col justify-center sm:text-left text-center">
+            <span class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-black tracking-[0.16em] text-white uppercase leading-tight">TECNOLOGIA</span>
+            <span class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-black tracking-[0.16em] text-amber-300 uppercase leading-tight">& INOVAÇÃO</span>
+          </div>
+        </div>
+      </a>
+      <div class="text-xs text-amber-300/80 font-mono tracking-wider uppercase font-semibold mt-1">
+        Nexus Tecnologia e Inovação • Soluções Simples e Práticas
+      </div>
+    </div>
+  </div>
+
+    <header class="border-b border-amber-500/30 bg-black/90 backdrop-blur-md sticky top-0 z-50 shadow-2xl py-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between gap-4">
+      
+      <nav class="flex items-center gap-2 sm:gap-2.5 text-xs font-bold text-white overflow-x-auto no-scrollbar py-1">
+
+        <!-- 1. Moda 360 -->
+        <a href="/moda" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="sparkles" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Studio</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">360</span>
+          </div>
+        </a>
+
+        <!-- 2. Vitrine Digital -->
+        <a href="/vitrine" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="monitor" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Vitrine</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Digital</span>
+          </div>
+        </a>
+
+        <!-- 3. Revenda Auto -->
+        <a href="/revenda" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="car" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Revenda</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Auto</span>
+          </div>
+        </a>
+
+        <!-- 4. Marketing IA -->
+        <a href="/marketing" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="trending-up" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Marketing</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">IA</span>
+          </div>
+        </a>
+
+        <!-- 5. Desenvolvimento Web -->
+        <a href="/desenvolvimento" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="code" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Desenvolvimento</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Web</span>
+          </div>
+        </a>
+
+        <!-- 6. Saúde Integrada -->
+        <a href="/saude" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="activity" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Saúde</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Integrada</span>
+          </div>
+        </a>
+
+        <!-- 7. Embaixadora Virtual -->
+        <a href="/turismo" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="compass" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Embaixadora</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Virtual</span>
+          </div>
+        </a>
+
+        <!-- 8. Concierge Virtual (Hotéis & Resorts) -->
+        <a href="/concierges" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="hotel" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Concierge</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Hotéis & Resorts</span>
+          </div>
+        </a>
+
+        <!-- Sobre Nós -->
+        <a href="/sobre" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/40 bg-black/80 hover:bg-amber-950/40 hover:border-amber-400 text-white hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="award" class="w-4 h-4 text-amber-400 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white group-hover:text-amber-300">Sobre</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400">Nós</span>
+          </div>
+        </a>
+
+        <!-- Contato -->
+        <a href="/fale-conosco" class="menu-aura h-11 px-3 rounded-xl border border-amber-500/30 bg-black/70 hover:bg-amber-950/30 hover:border-amber-400 text-white/80 hover:text-amber-300 transition-all duration-300 flex items-center justify-center space-x-2 shrink-0 select-none group">
+          <i data-lucide="phone" class="w-4 h-4 text-amber-400/80 shrink-0 group-hover:scale-110 transition-transform"></i>
+          <div class="flex flex-col text-center leading-none space-y-0.5">
+            <span class="text-[11px] font-bold text-white/90 group-hover:text-amber-300">Fale</span>
+            <span class="text-[9.5px] font-black uppercase tracking-wider text-amber-400/80">Conosco</span>
+          </div>
+        </a>
+
+      </nav>
+
+    </div>
+  </header>
+
+  <div id="nexus-global-bar"></div>
+  <script src="/global-bar.js" defer></script>
+
+  
+  <!-- STUDIO INOVADOR 360 - HUB MULTIVERTICAL -->
+  <section id="studio-360-section" class="relative py-14 px-4 sm:px-6 overflow-hidden">
+    <div id="studio-bg-wrapper" class="fixed inset-0 -z-10 pointer-events-none transition-all duration-700">
+      <img id="studio-bg-img" src="/images/inovamoda-mosaic.png" alt="Studio Inovador 360" class="w-full h-full object-cover object-center opacity-35 transition-opacity duration-500" />
+      <div class="absolute inset-0 bg-black/75"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+      <!-- CABEÇALHO DO HUB -->
+      <div class="text-center max-w-4xl mx-auto mb-10">
+        <div class="inline-flex items-center space-x-2 px-3.5 py-1 rounded-full border border-cyan-500/35 bg-cyan-500/10 text-cyan-300 text-[11px] font-bold uppercase tracking-widest mb-4">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>Nexus Tecnologia e Inovação • Hub Multivertical</span>
+        </div>
+        <h2 class="text-4xl sm:text-5xl md:text-6xl font-black text-white tracking-tight mb-6">
+          Studio Inovador <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-pink-400 to-purple-500">360</span>
+        </h2>
+
+        <!-- CARD AMARELO ÂMBAR DA DESCRIÇÃO -->
+        <div class="rounded-3xl bg-gradient-to-br from-amber-500/15 via-amber-950/55 to-slate-950/85 border border-amber-400/40 backdrop-blur-xl p-6 sm:p-8 shadow-[0_0_50px_rgba(245,158,11,0.18)] mb-5 text-center">
+          <p class="text-lg md:text-xl text-amber-50 font-semibold leading-snug mb-3">
+            O mundo está mudando, os clientes estão mais exigentes — e a <span class="text-amber-300 font-bold">Nexus</span> está evoluindo na frente dessa tendência.
+          </p>
+          <p class="text-sm md:text-base text-amber-100/85 leading-relaxed max-w-3xl mx-auto mb-5">
+            Hoje ninguém quer mais tentar imaginar como vai ficar: <strong class="text-white">seu cliente quer enxergar o resultado pronto antes de fechar</strong>. <strong class="text-amber-300">Através de nossas verticais específicas, você personaliza tudo em segundos</strong> — a partir de uma única foto, combinando <strong class="text-white">imagens de referência</strong> e <strong class="text-white">comandos naturais de voz</strong>, do seu jeito, para encantar na hora e eliminar qualquer dúvida na venda.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-2.5">
+            <span class="px-3.5 py-1.5 rounded-full bg-amber-950/80 border border-amber-400/35 text-xs font-semibold text-amber-200">📸 Basta 1 Foto Real</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-amber-950/80 border border-amber-400/35 text-xs font-semibold text-amber-200">🎙️ Comandos por Voz</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-amber-950/80 border border-amber-400/35 text-xs font-semibold text-amber-200">⚡ Antes × Depois na Hora</span>
+          </div>
+        </div>
+
+        <p class="text-xs md:text-sm text-slate-300 font-medium">
+          Escolha uma vertical abaixo e veja como transformar atendimento em fechamento imediato:
+        </p>
+      </div>
+
+      <!-- 5 CARDS DO HUB -->
+      <div id="studio-hub-cards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5 mb-14"></div>
+
+      <!-- VÍDEOS DEMONSTRATIVOS & ARQUITETURA SOBERANA — MODA & CALÇADOS -->
+      <div id="showcase-moda" class="max-w-6xl mx-auto mb-12 text-left">
+        <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-[#0c1220] to-black border border-amber-500/40 p-6 md:p-10 shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
+          <div class="grid lg:grid-cols-12 gap-6 items-stretch mb-8 pb-8 border-b border-white/10">
+            <div class="lg:col-span-7 flex flex-col justify-between">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-widest mb-4">
+                  ⚡ Engenharia Visual Proprietária • Infraestrutura Soberana AWS
+                </div>
+                <h3 class="text-2xl md:text-4xl font-black text-white leading-tight mb-4">
+                  O que o varejo global implora há uma década —
+                  <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-cyan-400">
+                    finalmente resolvido com precisão cirúrgica.
+                  </span>
+                </h3>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed">
+                  Não é filtro. Não é colagem. Enquanto o mercado tenta improvisar provadores com APIs genéricas que
+                  deformam rostos, inventam costuras e distorcem o produto real, a
+                  <strong class="text-white">Nexus Holding Group</strong> e a
+                  <strong class="text-white">Nexus Tecnologia e Inovação</strong> operam
+                  <strong class="text-white">Motores Neurais em GPU Dedicada na AWS</strong>, calibrados
+                  individualmente para cada segmento — sem modelos públicos, com
+                  <strong class="text-white">0 portas de entrada</strong>, conformidade
+                  <strong class="text-white">LGPD</strong> e criptografia ponta a ponta (
+                  <strong class="text-amber-300">TLS 1.3 &amp; AES-256</strong>).
+                </p>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 rounded-2xl bg-slate-950/90 border border-cyan-500/35 p-5 flex flex-col justify-between gap-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-sm font-extrabold text-sky-200">🎬 Arquitetura de Estúdio 360°</span>
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/35">
+                  ● GPU DEDICADA AWS
+                </span>
+              </div>
+              <div class="space-y-2.5 text-xs leading-relaxed">
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/10 text-slate-300">
+                  <span>❌</span>
+                  <span>
+                    <strong class="text-white">Mercado Comum:</strong> APIs públicas genéricas, lentas, sem controle
+                    de marca, com distorção de produto e custo alto por clique.
+                  </span>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-400/30 text-slate-100">
+                  <span>👑</span>
+                  <span>
+                    <strong class="text-amber-300">Padrão Nexus:</strong> Vitrine 360° instantânea com escalabilidade
+                    ilimitada de acessos + <strong class="text-white">Motores Dedicados por Vertical</strong> sob demanda.
+                  </span>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-cyan-200 text-[11px] font-semibold">
+                  🔒 TLS 1.3 &amp; AES-256
+                </span>
+                <span class="px-2.5 py-1 rounded-md bg-purple-500/10 border border-purple-500/30 text-purple-200 text-[11px] font-semibold">
+                  🛡️ 0 Portas de Entrada
+                </span>
+                <span class="px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-200 text-[11px] font-semibold">
+                  ⚡ 0% Alucinação
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">01 · GPU por Vertical</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Calibração Cirúrgica</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Cada segmento (Verão, Inverno, Masculino) roda em pipeline próprio, preservando couro, costura e sombra real no solo.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">02 · Zero Alucinação</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">100% Fiel ao Produto</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">O calçado não é "reinventado" pela IA: o cliente prova exatamente o modelo, cor e recorte que vai receber em casa.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">03 · Escala Infinita</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Híbrido Inteligente</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Navegação 360° (0°, 90°, 180°, 270°) instantânea para milhões de acessos + GPU elástica sob demanda para novos SKUs.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">04 · Soberania Total</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Sem Modelos Públicos</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Infraestrutura isolada na AWS com conformidade LGPD nativa, sem filtros terceiros e sem expor seu acervo.</p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="rounded-2xl bg-slate-950/90 border border-pink-500/35 hover:border-pink-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-pink-500/15 text-pink-300 border-pink-500/30">GPU Calçados Verão</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-fem-verao.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Calçados — Feminino Verão</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Sandálias, rasteiras, mocassins &amp; tênis leves em 360°</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-purple-500/35 hover:border-purple-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-purple-500/15 text-purple-300 border-purple-500/30">GPU Calçados Inverno</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-fem-inverno.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Calçados — Feminino Inverno</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Botas montaria, cano longo &amp; coturnos em 360°</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-cyan-500/35 hover:border-cyan-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-cyan-500/15 text-cyan-300 border-cyan-500/30">GPU Calçados Masc.</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-masculino.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Calçados — Masculino</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Sociais Derby, sapatênis &amp; sneakers masculinos em 360°</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-indigo-500/35 hover:border-indigo-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-indigo-500/15 text-indigo-300 border-indigo-500/30">GPU Íntima &amp; Night</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-intima-night.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Íntima &amp; Night (Masc. e Fem.)</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Pijamas de cetim, camisolas e robes elegantes em suíte — 100% comportado</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-emerald-500/35 hover:border-emerald-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-emerald-500/15 text-emerald-300 border-emerald-500/30">GPU Moda Festa</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-festa-gala.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Festa &amp; Gala (Masc. e Fem.)</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Vestidos de alta costura (Esmeralda, Champagne, Safira) &amp; Black-Tie na mesma cena</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-amber-500/35 hover:border-amber-400/60 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-amber-500/15 text-amber-300 border-amber-500/30">GPU Inclusão PcD</span>
+                  <span class="text-[11px] text-slate-400 font-mono">360° • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-pcd.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Moda Inclusiva PcD (Masc. e Fem.)</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Caimento real adaptado para cadeirantes no boulevard urbano</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VÍDEOS DEMONSTRATIVOS & ARQUITETURA SOBERANA — AUTOMOTIVO -->
+      <div id="showcase-auto" class="max-w-6xl mx-auto mb-12 text-left hidden">
+        <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-[#0c1220] to-black border border-amber-500/40 p-6 md:p-10 shadow-[0_20px_60px_rgba(0,0,0,0.7)]">
+          <div class="grid lg:grid-cols-12 gap-6 items-stretch mb-8 pb-8 border-b border-white/10">
+            <div class="lg:col-span-7 flex flex-col justify-between">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold uppercase tracking-widest mb-4">
+                  ⚡ Engenharia Visual Proprietária • Infraestrutura Soberana AWS
+                </div>
+                <h3 class="text-2xl md:text-4xl font-black text-white leading-tight mb-4">
+                  Personalização Automotiva em Estúdio —
+                  <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-cyan-400">
+                    da roda ao interior da cabine em segundos.
+                  </span>
+                </h3>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed">
+                  Cada detalhe importa na venda de alto valor. A <strong class="text-white">Nexus Holding Group</strong> e a
+                  <strong class="text-white">Nexus Tecnologia e Inovação</strong> operam
+                  <strong class="text-white">Motores Neurais em GPU Dedicada na AWS</strong> calibrados para concessionárias,
+                  estúdios de customização e blindadoras — trocando <strong class="text-white">rodas, faixas, kit carbono, grade CSL, faróis DRL e revestimento interno</strong>
+                  com reflexos reais na lataria, sem modelos públicos, <strong class="text-white">0 portas de entrada</strong>,
+                  <strong class="text-white">LGPD</strong> e criptografia (<strong class="text-amber-300">TLS 1.3 &amp; AES-256</strong>).
+                </p>
+              </div>
+            </div>
+            <div class="lg:col-span-5 rounded-2xl bg-slate-950/90 border border-cyan-500/35 p-5 flex flex-col justify-between gap-4">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-sm font-extrabold text-sky-200">🎬 Arquitetura de Estúdio Automotivo</span>
+                <span class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/35">● GPU DEDICADA AWS</span>
+              </div>
+              <div class="space-y-2.5 text-xs leading-relaxed">
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-white/[0.03] border border-white/10 text-slate-300">
+                  <span>❌</span>
+                  <span><strong class="text-white">Mercado Comum:</strong> Renders estáticos caros ou IAs genéricas que deformam faróis, emblemas e lataria.</span>
+                </div>
+                <div class="flex items-start gap-2.5 p-3 rounded-xl bg-amber-500/10 border border-amber-400/30 text-slate-100">
+                  <span>👑</span>
+                  <span><strong class="text-amber-300">Padrão Nexus:</strong> Vitrine 360° instantânea com escalabilidade ilimitada de acessos + <strong class="text-white">Personalização Exata por Peça</strong>.</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-2.5 py-1 rounded-md bg-cyan-500/10 border border-cyan-500/30 text-cyan-200 text-[11px] font-semibold">🔒 TLS 1.3 &amp; AES-256</span>
+                <span class="px-2.5 py-1 rounded-md bg-purple-500/10 border border-purple-500/30 text-purple-200 text-[11px] font-semibold">🛡️ 0 Portas de Entrada</span>
+                <span class="px-2.5 py-1 rounded-md bg-amber-500/10 border border-amber-500/30 text-amber-200 text-[11px] font-semibold">⚡ 0% Alucinação</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">01 · Exterior Completo</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Rodas, Carbono &amp; Grade</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Troque jogos de rodas, lip frontal, aerofólio GT, faixas laterais e grade CSL sem distorcer o veículo real.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">02 · Reflexo Real</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Lataria &amp; Piso 100% Fiéis</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">A GPU preserva brilho metálico, sombras de estúdio e reflexos dos faróis DRL (Amarelo, Vermelho, Azul) no solo.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">03 · Cabine Sob Medida</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Bancos, Portas &amp; Volante</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Simule couro Kyalami, Yas Marina, Silverstone ou Fiona Red + volante em carbono mantendo painel e costura.</p>
+            </div>
+            <div class="rounded-xl bg-white/[0.025] border border-white/10 hover:border-amber-400/40 p-4 transition-all">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-amber-400 mb-1">04 · Soberania Total</div>
+              <h4 class="text-sm font-bold text-white mb-1.5">Sem Modelos Públicos</h4>
+              <p class="text-xs text-slate-400 leading-relaxed">Infraestrutura dedicada na AWS com LGPD, 0 portas de entrada e TLS 1.3 &amp; AES-256 para sua concessionária.</p>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="rounded-2xl bg-slate-950/90 border border-cyan-500/40 hover:border-cyan-400/70 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-cyan-500/15 text-cyan-300 border-cyan-500/30">GPU Exterior 360°</span>
+                  <span class="text-[11px] text-slate-400 font-mono">11 Etapas • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-auto-bmw.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Automotivo — Exterior BMW M3 (11 Etapas)</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Rodas Bronze/Diamantada/BBS, Faixas Performance, Kit Carbono, Grade CSL &amp; Faróis DRL (Amarelo, Vermelho e Azul)</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+
+            <div class="rounded-2xl bg-slate-950/90 border border-amber-500/40 hover:border-amber-400/70 p-5 flex flex-col justify-between gap-4 transition-all">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="text-[11px] font-bold px-2.5 py-1 rounded-full border bg-amber-500/15 text-amber-300 border-amber-500/30">GPU Interior Cabine</span>
+                  <span class="text-[11px] text-slate-400 font-mono">6 Etapas • HD</span>
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden bg-black border border-white/10 mb-3">
+                  <video src="/videos/studio-360-auto-interior.mp4" controls autoplay loop muted playsinline preload="metadata" class="w-full h-full object-contain bg-[#07090d]"></video>
+                </div>
+                <h4 class="text-base font-bold text-white">Automotivo — Interior Cabine BMW M3 (6 Etapas)</h4>
+                <p class="text-xs text-slate-400 mt-1 leading-relaxed">Couro Preto → Laranja Kyalami → Volante Carbono → Azul Yas Marina → Branco Silverstone → Vermelho Fiona</p>
+              </div>
+              <div class="pt-3 border-t border-white/10 flex items-center justify-between text-[11px] text-slate-400">
+                <span>Vitrine 360° Instantânea + Vídeo GPU</span>
+                <span class="text-amber-300 font-semibold">Nexus 360°</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTEÚDO DINÂMICO DA VERTICAL ATIVA -->
+      <div id="studio-vertical-content" class="space-y-14"></div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      const VERTICALS = [
+        {
+          id: 'moda',
+          cardTitle: 'Moda & Calçados',
+          heroTitleHtml: 'Moda &amp; <span class="text-transparent bg-clip-text bg-gradient-to-r from-pink-400 to-purple-500">Calçados</span>',
+          subtitle: 'Provador Virtual 3D',
+          badge: 'Moda & Calçados',
+          icon: 'shirt',
+          thumb: '/images/inovamoda-mosaic.png',
+          bgImage: '/images/inovamoda-mosaic.png',
+          accentGradient: 'from-pink-400 to-purple-500',
+          borderActive: 'border-pink-500/70 bg-pink-500/15 shadow-[0_0_25px_rgba(236,72,153,0.25)]',
+          activeOptionClass: 'bg-pink-500/20 border-pink-500/50 shadow-[0_0_20px_rgba(236,72,153,0.15)]',
+          slogan: 'Em tempo real, revele todos os estilos que existem em você.',
+          description: 'A evolução definitiva das vendas de Moda pela internet e loja física. O Provador Virtual 3D alimentado por Inteligência Artificial Soberana que reduz trocas e devoluções a quase zero.',
+          kpis: [
+            { tag: 'Aumento de', metric: 'Conversão +40%', detail: 'A recomendação de caimento perfeito elimina o medo de errar o tamanho, disparando a confiança do comprador e gerando um crescimento expressivo nas vendas.', source: 'Fonte: Benchmarks Fashion Tech (Threekit / Shopify VTO) & Estudo Gallino & Moreno', color: 'emerald', icon: 'check-circle-2' },
+            { tag: 'Redução de até', metric: 'Devoluções -70%', detail: 'Cerca de 70% das devoluções de moda ocorrem por erro ou dúvida de tamanho/caimento. A precisão biométrica 3D reduz drasticamente a logística reversa e protege sua margem.', source: 'Fonte: Coresight Research & National Retail Federation (NRF) — Trocas por Caimento', color: 'pink', icon: 'refresh-cw' },
+            { tag: 'Segurança e', metric: 'Privacidade LGPD', detail: 'Arquitetura Soberana com processamento fechado. Os dados biométricos são deletados no ato, blindando 100% sua empresa contra qualquer risco jurídico.', source: 'Fonte: Lei Geral de Proteção de Dados (Lei nº 13.709/2018) & Arquitetura Nexus', color: 'blue', icon: 'shield-check' },
+          ],
+          simulator: {
+            uploadTitle: 'Construir Avatar 3D',
+            uploadDesc: 'Envie uma foto ou vídeo rápido dando uma volta completa para criarmos o seu "Gêmeo Digital".',
+            externalRefLabel: 'Referência Externa (Peça / Tecido)',
+            requirements: [
+              { title: 'Iluminação', text: 'Ambiente claro e bem iluminado.' },
+              { title: 'Roupa Atual', text: 'Use roupas mais justas para a IA ler o formato do corpo.' },
+              { title: 'Posição', text: 'Câmera na altura do peito/cintura, celular na vertical.' },
+            ],
+            simulatorTitle: 'Simulador de Loja B2B',
+            simulatorSubtitle: 'Selecione as peças do catálogo abaixo. A IA mapeia a postura corporal, ajusta a iluminação dinâmica e sobrepõe as peças respeitando a física do tecido.',
+            policyTitle: 'Política de Trocas Inteligente',
+            policyText: 'Nossa IA recomenda o tamanho exato e o caimento perfeito para o biotipo do cliente, reduzindo trocas por divergência de tamanho.',
+            options: [
+              { id: 'beach', title: 'Moda Praia (Summer)', description: 'Biquínis, maiôs e saídas de praia', voiceCmd: '"Testar saída de praia em linho leve"' },
+              { id: 'lingerie', title: 'Roupa Íntima (Lingerie)', description: 'Conjuntos rendados e peças delicadas', voiceCmd: '"Simular conjunto renda bordô"' },
+              { id: 'nightwear', title: 'Linha Night (Camisolas)', description: 'Pijamas de seda e camisolas', voiceCmd: '"Pijama seda champagne noturno"' },
+              { id: 'dress', title: 'Vestido de Gala (Seda)', description: 'Simulação de caimento de tecido fino', voiceCmd: '"Vestido longo seda verde esmeralda"' },
+              { id: 'fitness', title: 'Moda Fitness', description: 'Leggings, tops e compressão esportiva', voiceCmd: '"Conjunto fitness grafite alta compressão"' },
+              { id: 'executive', title: 'Look Executivo', description: 'Alfaiataria, blazers e ternos femininos', voiceCmd: '"Blazer alfaiataria off-white acinturado"' },
+              { id: 'jacket', title: 'Look Casual Inverno', description: 'Jaqueta de couro + blusa de lã', voiceCmd: '"Jaqueta couro preta sobre tricô creme"' },
+              { id: 'casual', title: 'Streetwear Verão', description: 'Camiseta e óculos de sol', voiceCmd: '"Camiseta oversized areia com óculos"' },
+              { id: 'male-suit', title: 'Alfaiataria Masculina', description: 'Ternos e moda social para homens', voiceCmd: '"Terno slim azul-marinho italiano"' },
+              { id: 'male-casual', title: 'Masculino Casual', description: 'Camisas pólo, jeans e jaquetas', voiceCmd: '"Pólo piquet preta com jeans escuro"' },
+              { id: 'kids-play', title: 'Infantil (Kids Casual)', description: 'Roupas leves para brincar', voiceCmd: '"Conjunto algodão orgânico infantil"' },
+              { id: 'kids-winter', title: 'Infantil Inverno', description: 'Casacos e moletons infantis', voiceCmd: '"Moletom peluciado com capuz"' },
+              { id: 'sneakers', title: 'Calçados (Sneakers)', description: 'Tênis e calçados em 3D', voiceCmd: '"Tênis branco couro minimalista"' },
+            ],
+          },
+          specialHighlight: {
+            badge: 'Acessibilidade e Inclusão',
+            title: 'Moda Inclusiva para Pessoas com Deficiência (PcD)',
+            description: 'O InovaModa 360 transcende as barreiras do provador físico. A nossa Inteligência Artificial mapeia as medidas com precisão através de uma única foto frontal, que pode ser feita no conforto de casa em um ambiente bem iluminado, sem a necessidade de se deslocar até a loja física. Uma tecnologia desenvolvida para abraçar pessoas com dificuldade de mobilidade ou limitações físicas, garantindo total autonomia, conforto e dignidade.',
+          },
+          infraMiddle: { title: 'SMPL Mesh', sub: 'Mapeamento 3D', desc: 'Precisão biométrica cirúrgica' },
+          voiceExamples: ['"Quero um blazer verde esmeralda em seda"', '"Testar look em ambiente noturno"'],
+        },
+        {
+          id: 'auto',
+          cardTitle: 'Automotivo',
+          heroTitleHtml: '<span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Automotivo</span>',
+          subtitle: 'Estética & Customização',
+          badge: 'Automotivo',
+          icon: 'car',
+          thumb: '/images/studio-auto-overlook-bg.jpg',
+          bgImage: '/images/studio-auto-overlook-bg.jpg',
+          accentGradient: 'from-cyan-400 to-blue-500',
+          borderActive: 'border-cyan-500/70 bg-cyan-500/15 shadow-[0_0_25px_rgba(6,182,212,0.25)]',
+          activeOptionClass: 'bg-cyan-500/20 border-cyan-500/50 shadow-[0_0_20px_rgba(6,182,212,0.15)]',
+          slogan: 'Enxergue cada detalhe do projeto antes da primeira chave tocar o carro.',
+          description: 'Customização de interior e exterior por voz e imagens externas: combine pintura, aerofólio, descarga, tarjas, rodas, pneus e estofados antes de executar na oficina ou concessionária.',
+          kpis: [
+            { tag: 'Conversão Comprovada', metric: 'Conversão +40%', detail: 'Configuradores visuais eliminam a insegurança em compras de alto valor: o comprador enxerga pintura, aerofólio, descarga e interior juntos, fechando pacotes completos.', source: 'Fonte: Threekit Visual Commerce & Estudo de Caso Shopify (Automotivo/Alto Valor)', color: 'emerald', icon: 'trending-up' },
+            { tag: 'Engajamento Real', metric: '82% de Interação', detail: 'Mais de 82% dos visitantes interagem ativamente com visualizações configuráveis quando disponíveis, aumentando o tempo de permanência e o desejo pelo projeto.', source: 'Fonte: Relatório de Comércio Visual Threekit (3D/AR Product Engagement)', color: 'cyan', icon: 'eye' },
+            { tag: 'Composição Exclusiva', metric: 'Imagens Externas', detail: 'Combine a foto real do carro do cliente com referências externas de aerofólio, escapamento, tarjas e rodas — aprovando o orçamento antes da primeira chave tocar o carro.', source: 'Fonte: Arquitetura Nexus Studio Inovador 360 (Antes × Depois)', color: 'blue', icon: 'layers' },
+          ],
+          simulator: {
+            uploadTitle: 'Simular no Seu Veículo',
+            uploadDesc: 'Envie uma foto real do carro (ou use nossa cena de exemplo) e combine referências externas de peças e acabamentos.',
+            externalRefLabel: 'Referência Externa (Aerofólio, Roda, Pintura)',
+            requirements: [
+              { title: 'Iluminação', text: 'Fotografe em local claro ou garagem bem iluminada, evitando reflexos estourados.' },
+              { title: 'Ângulo Ideal', text: 'Capture em 3/4 diagonal para visualizar lateral, traseira ou frente com precisão.' },
+              { title: 'Interior', text: 'Para bancos e volante, fotografe com a porta aberta pegando painel e estofado.' },
+            ],
+            simulatorTitle: 'Simulador Automotivo B2B',
+            simulatorSubtitle: 'Selecione os módulos de customização abaixo ou use comandos de voz. A IA mapeia lataria, vidros, sombras e reflexos respeitando o modelo real do veículo.',
+            policyTitle: 'Orçamento & Garantia Visual',
+            policyText: 'Cada simulação pode ser vinculada ao código exato da peça, película ou tecido da sua oficina, evitando retrabalho e divergência na entrega.',
+            options: [
+              { id: 'pintura-acetinada', title: 'Pintura Azul-Esmeralda Acetinada', description: 'Envelopamento ou repintura com brilho acetinado profundo', voiceCmd: '"Aplicar pintura azul-esmeralda acetinada"' },
+              { id: 'aerofolio-carbono', title: 'Aerofólio em Fibra de Carbono', description: 'Composição com peça externa esportiva na tampa traseira', voiceCmd: '"Simular aerofólio em fibra de carbono"' },
+              { id: 'descarga-dupla', title: 'Escapamento Ponteira Dupla', description: 'Difusor traseiro esportivo com ponteiras em inox queimado', voiceCmd: '"Adicionar descarga dupla em inox"' },
+              { id: 'tarjas-esportivas', title: 'Tarjas & Faixas Racing', description: 'Faixas laterais ou no capô com filete contrastante', voiceCmd: '"Aplicar tarja esportiva lateral preta"' },
+              { id: 'rodas-forjadas', title: 'Rodas Forjadas & Pneus Perfil Baixo', description: 'Troca de aro 20" grafite com pinças de freio coloridas', voiceCmd: '"Trocar para rodas forjadas aro 20 grafite"' },
+              { id: 'couro-caramelo', title: 'Interior Couro Caramelo', description: 'Bancos e forração de portas com costura diamante', voiceCmd: '"Couro caramelo nos bancos com costura diamante"' },
+              { id: 'alcantara-volante', title: 'Volante & Console em Alcântara', description: 'Acabamento esportivo com marcação central em vermelho', voiceCmd: '"Aplicar alcântara grafite no volante"' },
+              { id: 'pack-black', title: 'Chrome Delete & Pack Black', description: 'Frisos, grade e retrovisores em black piano', voiceCmd: '"Fazer chrome delete em black piano"' },
+            ],
+          },
+          specialHighlight: {
+            badge: 'Diferencial Exclusivo Automotivo',
+            title: 'Composição com Imagens Externas & Aprovação Antes da Primeira Chave',
+            description: 'Diferente de catálogos genéricos, o Inova Auto 360 permite que o cliente traga uma foto de referência de qualquer aerofólio, roda, pintura ou estofado encontrado na internet e veja imediatamente como aquela combinação fica aplicada no carro dele. Sua oficina ou loja fecha pacotes completos com ticket muito maior e zero arrependimento na entrega.',
+          },
+          infraMiddle: { title: 'Composição Espacial', sub: 'Luz & Perspectiva Real', desc: 'Preserva sombras e proporção' },
+          voiceExamples: ['"Couro caramelo nos bancos com costura diamante"', '"Simular aerofólio em carbono e ponteira dupla"'],
+        },
+        {
+          id: 'obra',
+          cardTitle: 'Obras',
+          heroTitleHtml: '<span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">Obras</span>',
+          subtitle: 'Pisos & Revestimentos',
+          badge: 'Construção',
+          icon: 'hammer',
+          thumb: '/images/studio-obra-bg.jpg',
+          bgImage: '/images/studio-obra-bg.jpg',
+          accentGradient: 'from-amber-400 to-orange-500',
+          borderActive: 'border-amber-500/70 bg-amber-500/15 shadow-[0_0_25px_rgba(245,158,11,0.25)]',
+          activeOptionClass: 'bg-amber-500/20 border-amber-500/50 shadow-[0_0_20px_rgba(245,158,11,0.15)]',
+          slogan: 'Decisões de obra e reforma sem arrependimento antes de comprar o primeiro metro quadrado.',
+          description: 'Visualize porcelanatos, pisos vinílicos e madeira, rodapés, tintas e texturas diretamente na foto da obra do cliente, preservando a iluminação natural do ambiente.',
+          kpis: [
+            { tag: 'Potencial de Venda', metric: 'Até +94% Conversão', detail: 'Experiências visuais interativas que substituem catálogos estáticos aceleram a decisão de compra no balcão ao mostrar piso, parede e rodapé na própria obra.', source: 'Fonte: Dados de Plataforma Shopify (3D/AR vs. Imagens Estáticas 2D)', color: 'emerald', icon: 'trending-up' },
+            { tag: 'Engenharia & Obra', metric: 'Menos Retrabalho', detail: 'Validar visualmente acabamentos e revestimentos antes da execução evita erros de escolha e custos extras de reconstrução em reformas e obras.', source: 'Fonte: MDPI Applied Sciences / Buildings (AR na Construção & Redução de Custos)', color: 'amber', icon: 'layers' },
+            { tag: 'Fidelidade Visual', metric: 'Luz Natural Real', detail: 'Preserva janelas, sombras e incidência solar do ambiente fotografado pelo cliente, evitando surpresas de tonalidade após a entrega do material.', source: 'Fonte: Arquitetura Nexus Studio Inovador 360', color: 'blue', icon: 'eye' },
+          ],
+          simulator: {
+            uploadTitle: 'Simular na Sua Obra',
+            uploadDesc: 'Envie uma foto do cômodo em reforma ou planta aberta e compare pisos, paredes e rodapés preservando a iluminação natural.',
+            externalRefLabel: 'Referência Externa (Piso, Pedra ou Tinta)',
+            requirements: [
+              { title: 'Enquadramento', text: 'Mostre encontro entre piso, rodapé e parede principal para melhor perspectiva.' },
+              { title: 'Luz Real', text: 'Fotografe com a iluminação natural ou luminárias reais que ficarão no ambiente.' },
+              { title: 'Ambiente Limpo', text: 'Quanto mais livre o piso estiver na foto, mais fiel fica a paginação simulada.' },
+            ],
+            simulatorTitle: 'Simulador de Obras & Revestimentos B2B',
+            simulatorSubtitle: 'Clique nos acabamentos abaixo para testar na hora em lojas de material de construção, marmorarias, construtoras e escritórios de arquitetura.',
+            policyTitle: 'Precisão de Metragem & Lote',
+            policyText: 'A visualização prévia evita devoluções de caixas fechadas por diferença de tonalidade percebida entre a loja e a luz real da casa do cliente.',
+            options: [
+              { id: 'calacatta-polido', title: 'Porcelanato Calacatta Claro', description: 'Veios sutis em alto brilho com paginação ampla 120×120', voiceCmd: '"Porcelanato calacatta claro no piso"' },
+              { id: 'carvalho-natural', title: 'Piso Vinílico Carvalho Natural', description: 'Textura amadeirada fosca com conforto térmico e acústico', voiceCmd: '"Aplicar piso carvalho natural acetinado"' },
+              { id: 'cimento-queimado', title: 'Cimento Queimado Acetinado', description: 'Estética contemporânea sem juntas aparentes', voiceCmd: '"Piso em cimento queimado cinza médio"' },
+              { id: 'areia-mineral', title: 'Parede Areia Mineral Fosca', description: 'Tinta acrílica fosca com tom quente e sofisticado', voiceCmd: '"Parede em tom areia mineral fosco"' },
+              { id: 'rodape-preto', title: 'Rodapé Preto Fosco 15cm', description: 'Contraste arquitetônico moderno em poliestireno', voiceCmd: '"Rodapé preto fosco com piso carvalho"' },
+              { id: 'painel-ripa', title: 'Parede Destaque Ripada / Pedra', description: 'Revestimento 3D ou filete de pedra natural na parede foco', voiceCmd: '"Aplicar revestimento pedra natural na parede"' },
+              { id: 'ilha-marmore', title: 'Bancada Quartzito Escovado', description: 'Simulação de pedra natural para cozinhas e banheiros', voiceCmd: '"Simular bancada em quartzito escovado"' },
+              { id: 'iluminacao-sanca', title: 'Sanca LED Luz Quente 3000K', description: 'Ambientação cênica no forro de gesso rebaixado', voiceCmd: '"Ativar iluminação indireta quente no teto"' },
+            ],
+          },
+          specialHighlight: {
+            badge: 'Precisão de Luz & Perspectiva',
+            title: 'Fidelidade de Luz Natural & Zero Surpresa na Compra por Metro Quadrado',
+            description: 'O maior motivo de arrependimento em lojas de pisos e tintas é escolher a cor sob o holofote do showroom e descobrir que ela muda completamente dentro da obra. O Inova Obra 360 lê as janelas, sombras e temperatura de cor da foto real do cliente, garantindo aprovação segura antes da compra do primeiro metro quadrado.',
+          },
+          infraMiddle: { title: 'Composição Espacial', sub: 'Luz & Perspectiva Real', desc: 'Preserva sombras e proporção' },
+          voiceExamples: ['"Porcelanato calacatta claro no piso"', '"Parede em tom areia mineral fosco"'],
+        },
+        {
+          id: 'moveis',
+          cardTitle: 'Móveis',
+          heroTitleHtml: '<span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-500">Móveis</span>',
+          subtitle: 'Estofados & Decoração',
+          badge: 'Móveis & Design',
+          icon: 'sofa',
+          thumb: '/images/studio-moveis-bg.jpg',
+          bgImage: '/images/studio-moveis-bg.jpg',
+          accentGradient: 'from-emerald-400 to-teal-500',
+          borderActive: 'border-emerald-500/70 bg-emerald-500/15 shadow-[0_0_25px_rgba(16,185,129,0.25)]',
+          activeOptionClass: 'bg-emerald-500/20 border-emerald-500/50 shadow-[0_0_20px_rgba(16,185,129,0.15)]',
+          slogan: 'O cliente enxerga o sofá e o tecido perfeitos dentro da própria sala antes da fabricação.',
+          description: 'Teste tecidos como linho cru, veludo e bouclé em sofás, poltronas e tapetes diretamente na sala real do cliente, com consultoria cognitiva de estilo.',
+          kpis: [
+            { tag: 'Dor do Consumidor', metric: '59% Têm Dificuldade', detail: 'Mais de 59% dos compradores não conseguem imaginar se o móvel ou tecido combina com a sala. Mostrar na foto real do ambiente resolve essa trava na hora.', source: 'Fonte: Pesquisa de Consumo & Journal of Marketing (Visualização Espacial)', color: 'emerald', icon: 'eye' },
+            { tag: 'Margem Protegida', metric: '-25% a -40% Trocas', detail: 'Pré-visualizar tecidos, cores e proporções no ambiente real derruba drasticamente arrependimentos e custos pesados de logística reversa em móveis.', source: 'Fonte: Benchmarks Shopify & Threekit (Varejo de Móveis e Decoração)', color: 'pink', icon: 'trending-up' },
+            { tag: 'Tempo de Decisão', metric: '2x a 3x Engajamento', detail: 'Casais e famílias passam 2x a 3x mais tempo testando tecidos com a Consultora Cognitiva, aumentando a confiança para encomendar peças sob medida.', source: 'Fonte: Benchmarks de E-commerce Imersivo Shopify / Threekit', color: 'blue', icon: 'layers' },
+          ],
+          simulator: {
+            uploadTitle: 'Simular na Sua Sala',
+            uploadDesc: 'Envie a foto da sala de estar, jantar ou quarto e teste tecidos, texturas e composições de tapetes em segundos.',
+            externalRefLabel: 'Referência Externa (Tecido, Sofá ou Tapete)',
+            requirements: [
+              { title: 'Ambiente Vazio (Ideal)', text: 'Fotos de ambientes vazios entregam maior fidelidade ao projeto do que a substituição de itens existentes.' },
+              { title: 'Ambiente Aberto', text: 'Fotografe a sala de ponta a ponta mostrando piso, sofá e parede principal.' },
+              { title: 'Sem Flash Direto', text: 'Use a luz ambiente da sala para manter a textura fiel de linhos e veludos.' },
+              { title: 'Proporção', text: 'Mantenha o celular na altura do olhar para simular escala real dos móveis.' },
+            ],
+            simulatorTitle: 'Simulador de Móveis & Estofados B2B',
+            simulatorSubtitle: 'Ideal para lojas de móveis planejados, estofarias e decoradores. Selecione os materiais abaixo ou dê o comando por voz junto com o cliente.',
+            policyTitle: 'Fabricação Sob Medida Segura',
+            policyText: 'Em móveis sob encomenda, a aprovação visual prévia elimina recusas na entrega por escolha equivocada de tecido ou contraste com o tapete.',
+            options: [
+              { id: 'linho-cru', title: 'Sofá em Linho Cru Natural', description: 'Trama orgânica respirável em tom neutro atemporal', voiceCmd: '"Sofá em linho cru natural"' },
+              { id: 'veludo-musgo', title: 'Veludo Verde Musgo', description: 'Toque macio com profundidade cromática sofisticada', voiceCmd: '"Veludo verde musgo no sofá"' },
+              { id: 'boucle-offwhite', title: 'Bouclé Off-White Orgânico', description: 'Tendência internacional em poltronas e sofás curvos', voiceCmd: '"Aplicar bouclé off-white no estofado"' },
+              { id: 'couro-envelhecido', title: 'Couro Natural Caramelo', description: 'Acabamento nobre para poltronas e livings amplos', voiceCmd: '"Poltrona em couro natural caramelo"' },
+              { id: 'tapete-areia', title: 'Tapete Belga Areia Claro', description: 'Harmonização de base clara para ampliar visualmente a sala', voiceCmd: '"Tapete areia claro para harmonizar"' },
+              { id: 'mesa-freijo', title: 'Madeira Freijó Natural', description: 'Mesa de centro, aparador ou painel em lâmina natural', voiceCmd: '"Trocar madeira da mesa para freijó"' },
+              { id: 'almofadas-terracota', title: 'Composição Terracota & Sálvia', description: 'Pontos de cor em almofadas e mantas decorativas', voiceCmd: '"Adicionar almofadas terracota e sálvia"' },
+              { id: 'cortina-linho', title: 'Cortina Gaze de Linho', description: 'Filtragem suave de luz natural do piso ao teto', voiceCmd: '"Simular cortina em gaze de linho"' },
+            ],
+          },
+          specialHighlight: {
+            badge: 'Consultoria Cognitiva de Estilo',
+            title: 'Decisão Conjunta Sem Atritos para Casais, Famílias e Arquitetos',
+            description: 'Escolher um sofá ou móvel planejado envolve o investimento de anos. Com o Inova Móveis 360, o casal enxerga lado a lado o antes e o depois na própria sala, comparando linho, veludo ou bouclé com o tapete e a luz da casa — transformando indecisão em pedido fechado na mesma visita.',
+          },
+          infraMiddle: { title: 'Composição Espacial', sub: 'Luz & Perspectiva Real', desc: 'Preserva sombras e proporção' },
+          voiceExamples: ['"Sofá em linho cru natural"', '"Veludo verde musgo no sofá"'],
+        },
+        {
+          id: 'hotel',
+          cardTitle: 'Hospitality',
+          heroTitleHtml: '<span class="text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-indigo-500">Hospitality</span>',
+          subtitle: 'Suítes & Hotelaria',
+          badge: 'Hotelaria',
+          icon: 'building-2',
+          thumb: '/images/studio-hotel-bg.jpg',
+          bgImage: '/images/studio-hotel-bg.jpg',
+          accentGradient: 'from-violet-400 to-indigo-500',
+          borderActive: 'border-violet-500/70 bg-violet-500/15 shadow-[0_0_25px_rgba(139,92,246,0.25)]',
+          activeOptionClass: 'bg-violet-500/20 border-violet-500/50 shadow-[0_0_20px_rgba(139,92,246,0.15)]',
+          slogan: 'Aprove reformas, enxovais e ambientações hoteleiras com precisão visual executiva.',
+          description: 'Simule reformas e ambientações de suítes hoteleiras — cabeceiras, painéis ripados, enxoval, iluminação e pisos — antes de aprovar o investimento.',
+          kpis: [
+            { tag: 'Impacto Visual', metric: 'Até 3x Engajamento', detail: 'Experiências interativas e pré-visualizações imersivas geram até 3x mais impacto de marca e intenção de reserva do que fotos estáticas tradicionais.', source: 'Fonte: Relatórios Meta AR & Estudos Journal of Hospitality & Tourism', color: 'violet', icon: 'eye' },
+            { tag: 'Decisão Executiva', metric: 'Aprovação B2B Ágil', detail: 'Diretoria e investidores comparam reformas de suítes, cabeceiras ripadas e enxoval em minutos, evitando protótipos físicos caros antes da compra em lote.', source: 'Fonte: Pesquisas de Gestão Hoteleira & AEC (ResearchGate / Taylor & Francis)', color: 'emerald', icon: 'trending-up' },
+            { tag: 'Padronização', metric: 'Ecossistema Nexus', detail: 'Integra-se diretamente às Embaixadoras Virtuais e Concierges da Nexus Holding Group para elevar a experiência e o upselling da hospedagem.', source: 'Fonte: Arquitetura Nexus Holding Group', color: 'blue', icon: 'shield-check' },
+          ],
+          simulator: {
+            uploadTitle: 'Simular na Sua Suíte',
+            uploadDesc: 'Envie uma foto da suíte, recepção ou lobby atual e valide reformas, cabeceiras e enxoval antes da compra em lote.',
+            externalRefLabel: 'Referência Externa (Cabeceira, Enxoval, Painel)',
+            requirements: [
+              { title: 'Cama & Cabeceira', text: 'Enquadre a parede da cabeceira, criados-mudos e enxoval completo.' },
+              { title: 'Cenário Real', text: 'Use fotos com as luminárias de cabeceira acesas para validar clima acolhedor.' },
+              { title: 'Padrão de Rede', text: 'Permite testar replicação do mesmo conceito em múltiplas categorias de quarto.' },
+            ],
+            simulatorTitle: 'Simulador Hoteleiro Executivo B2B',
+            simulatorSubtitle: 'Selecione os elementos de retrofit ou nova ambientação abaixo para apresentar propostas comparáveis à diretoria do hotel ou resort.',
+            policyTitle: 'Compra em Lote Sem Risco',
+            policyText: 'Aprovar visualmente enxoval, marcenaria e iluminação antes de fechar pedidos para 30, 80 ou 200 suítes evita protótipos físicos demorados e erros de escala.',
+            options: [
+              { id: 'painel-ripado', title: 'Painel Ripado Carvalho', description: 'Marcenaria acústica elegante atrás da cabeceira', voiceCmd: '"Painel ripado carvalho na cabeceira"' },
+              { id: 'cabeceira-estofada', title: 'Cabeceira Estofada Linho', description: 'Módulos horizontais acolchoados de parede a parede', voiceCmd: '"Cabeceira estofada em linho bege"' },
+              { id: 'enxoval-hotelaria', title: 'Enxoval Branco 400 Fios', description: 'Padrão internacional de hotelaria de alto luxo', voiceCmd: '"Aplicar enxoval branco hotelaria 400 fios"' },
+              { id: 'enxoval-linho-bege', title: 'Enxoval Linho Bege Resort', description: 'Visual orgânico boutique para resorts e pousadas', voiceCmd: '"Enxoval bege linho na cama"' },
+              { id: 'piso-madeira-escura', title: 'Piso Madeira Escura Acetinada', description: 'Sofisticação térmica e fácil manutenção', voiceCmd: '"Piso madeira escura acetinada"' },
+              { id: 'luz-indireta', title: 'Iluminação Quente 2700K', description: 'Fitas LED embutidas no ripado e pendentes laterais', voiceCmd: '"Ativar iluminação quente indireta na suíte"' },
+              { id: 'cortina-blackout', title: 'Cortina Blackout + Voil', description: 'Automação hoteleira com caimento impecável', voiceCmd: '"Simular cortina blackout com voil"' },
+              { id: 'lobby-marmore', title: 'Recepção & Lounge Contemporâneo', description: 'Atualização visual de balcão, poltronas e luminárias', voiceCmd: '"Modernizar lobby com madeira e iluminação cênica"' },
+            ],
+          },
+          specialHighlight: {
+            badge: 'Ecossistema Nexus Holding Group',
+            title: 'Da Reforma Executiva à Experiência de Hóspede com Concierges IA',
+            description: 'O Inova Hospitality 360 acelera decisões de CAPEX para hotéis, resorts e pousadas — e se conecta de forma nativa às Embaixadoras Virtuais e Concierges de Luxo da Nexus Tecnologia e Inovação, elevando tanto a apresentação do empreendimento quanto o atendimento e upselling aos hóspedes.',
+          },
+          infraMiddle: { title: 'Composição Espacial', sub: 'Luz & Perspectiva Real', desc: 'Preserva sombras e proporção' },
+          voiceExamples: ['"Painel ripado carvalho na cabeceira"', '"Enxoval bege linho na cama"'],
+        },
+      ];
+
+      const KPI_COLORS = {
+        emerald: { border: 'border-emerald-500/30 shadow-[0_0_25px_rgba(16,185,129,0.15)]', iconBg: 'bg-emerald-500/10 border-emerald-500/20', iconText: 'text-emerald-400', tagText: 'text-emerald-400/90', divider: 'border-emerald-500/20', sourceText: 'text-emerald-200/60' },
+        cyan: { border: 'border-cyan-500/30 shadow-[0_0_25px_rgba(6,182,212,0.15)]', iconBg: 'bg-cyan-500/10 border-cyan-500/20', iconText: 'text-cyan-400', tagText: 'text-cyan-400/90', divider: 'border-cyan-500/20', sourceText: 'text-cyan-200/60' },
+        amber: { border: 'border-amber-500/30 shadow-[0_0_25px_rgba(245,158,11,0.15)]', iconBg: 'bg-amber-500/10 border-amber-500/20', iconText: 'text-amber-400', tagText: 'text-amber-400/90', divider: 'border-amber-500/20', sourceText: 'text-amber-200/60' },
+        violet: { border: 'border-violet-500/30 shadow-[0_0_25px_rgba(139,92,246,0.15)]', iconBg: 'bg-violet-500/10 border-violet-500/20', iconText: 'text-violet-400', tagText: 'text-violet-400/90', divider: 'border-violet-500/20', sourceText: 'text-violet-200/60' },
+        blue: { border: 'border-blue-500/30 shadow-[0_0_25px_rgba(59,130,246,0.15)]', iconBg: 'bg-blue-500/10 border-blue-500/20', iconText: 'text-blue-400', tagText: 'text-blue-400/90', divider: 'border-blue-500/20', sourceText: 'text-blue-200/60' },
+        pink: { border: 'border-pink-500/30 shadow-[0_0_25px_rgba(236,72,153,0.15)]', iconBg: 'bg-pink-500/10 border-pink-500/20', iconText: 'text-pink-400', tagText: 'text-pink-400/90', divider: 'border-pink-500/20', sourceText: 'text-pink-200/60' },
+      };
+
+      const state = {
+        activeId: 'moda',
+        lgpdAccepted: false,
+        hasScanned: false,
+        uploadedImage: null,
+        refImage: null,
+        activeOptionId: null,
+      };
+
+      const hubContainer = document.getElementById('studio-hub-cards');
+      const contentContainer = document.getElementById('studio-vertical-content');
+      const bgImg = document.getElementById('studio-bg-img');
+
+      function renderHub() {
+        hubContainer.innerHTML = VERTICALS.map((v) => {
+          const isSelected = v.id === state.activeId;
+          return `
+            <button type="button" data-vertical="${v.id}"
+              class="studio-hub-btn group relative text-left rounded-2xl border overflow-hidden transition-all duration-300 cursor-pointer flex flex-col justify-between h-full backdrop-blur-xl shadow-xl hover:-translate-y-1 ${isSelected ? v.borderActive : 'bg-slate-950/85 border-white/10 hover:border-white/30 hover:bg-slate-900/90'}">
+              <div class="h-1 w-full bg-gradient-to-r ${v.accentGradient} ${isSelected ? 'opacity-100' : 'opacity-60 group-hover:opacity-100'} transition-opacity"></div>
+              <div class="relative h-28 w-full overflow-hidden bg-slate-900">
+                <img src="${v.thumb}" alt="${v.cardTitle}" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-110" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/35 to-transparent"></div>
+                <div class="absolute top-2.5 left-3 right-3 flex items-center justify-between gap-2">
+                  <div class="w-8 h-8 rounded-xl bg-gradient-to-br ${v.accentGradient} p-[1px] shadow-lg shrink-0">
+                    <div class="w-full h-full rounded-[11px] bg-slate-950/85 flex items-center justify-center">
+                      <i data-lucide="${v.icon}" class="w-4 h-4 text-white"></i>
+                    </div>
+                  </div>
+                  <span class="text-[9px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-amber-200">360°</span>
+                </div>
+              </div>
+              <div class="p-4 flex-1 flex flex-col justify-between">
+                <div>
+                  <h3 class="font-extrabold text-lg text-white mb-0.5 tracking-tight">${v.cardTitle}</h3>
+                  <p class="text-xs text-slate-300/90">${v.subtitle}</p>
+                </div>
+                <div class="mt-3 pt-2.5 border-t border-white/10 flex items-center justify-between text-[11px] font-bold">
+                  <span class="text-transparent bg-clip-text bg-gradient-to-r ${v.accentGradient}">${isSelected ? 'Visualizando agora' : 'Explorar 360'}</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-slate-300 group-hover:translate-x-0.5 transition-transform"></i>
+                </div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        hubContainer.querySelectorAll('.studio-hub-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeId = btn.getAttribute('data-vertical');
+            state.lgpdAccepted = false;
+            state.hasScanned = false;
+            state.uploadedImage = null;
+            state.refImage = null;
+            state.activeOptionId = null;
+            renderAll();
+          });
+        });
+      }
+
+      function renderVertical() {
+        const v = VERTICALS.find((item) => item.id === state.activeId) || VERTICALS[0];
+        const scModa = document.getElementById('showcase-moda');
+        const scAuto = document.getElementById('showcase-auto');
+        if (scModa && scAuto) {
+          if (v.id === 'auto') {
+            scModa.classList.add('hidden');
+            scAuto.classList.remove('hidden');
+          } else {
+            scAuto.classList.add('hidden');
+            scModa.classList.remove('hidden');
+          }
+        }
+        bgImg.src = v.bgImage;
+        const sim = v.simulator;
+        const selectedOpt = sim.options.find((o) => o.id === state.activeOptionId);
+
+        const kpisHtml = v.kpis.map((kpi) => {
+          const ks = KPI_COLORS[kpi.color] || KPI_COLORS.emerald;
+          return `
+            <div class="bg-slate-900/85 p-6 rounded-2xl border ${ks.border} transition-all flex flex-col justify-between gap-4 h-full">
+              <div>
+                <div class="flex items-center gap-4 mb-4">
+                  <div class="w-12 h-12 rounded-full flex items-center justify-center border shrink-0 ${ks.iconBg}">
+                    <i data-lucide="${kpi.icon}" class="w-6 h-6 ${ks.iconText}"></i>
+                  </div>
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest leading-none block mb-1 ${ks.tagText}">${kpi.tag}</span>
+                    <span class="font-black text-white text-2xl leading-none tracking-wide block">${kpi.metric}</span>
+                  </div>
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed">${kpi.detail}</p>
+              </div>
+              <div class="pt-3 border-t ${ks.divider} text-[10px] ${ks.sourceText} font-medium leading-snug">${kpi.source}</div>
+            </div>
+          `;
+        }).join('');
+
+        const optionsHtml = sim.options.map((opt) => {
+          const isOptActive = state.activeOptionId === opt.id;
+          return `
+            <div data-opt="${opt.id}" class="sim-opt-card relative overflow-hidden rounded-xl border p-4 transition-all duration-300 ${
+              isOptActive ? `${v.activeOptionClass} cursor-default` : 'bg-slate-900/90 border-slate-700 hover:border-slate-500 hover:bg-slate-800/95 cursor-pointer opacity-90 hover:opacity-100'
+            } ${!state.hasScanned && !isOptActive ? 'opacity-60 cursor-not-allowed' : ''}">
+              ${isOptActive ? `<div class="absolute top-0 right-0 w-14 h-14 bg-amber-500/20 rounded-bl-full flex items-start justify-end p-2"><i data-lucide="check-circle-2" class="w-4 h-4 text-amber-300"></i></div>` : ''}
+              <div class="flex items-center gap-3 mb-2">
+                <div class="w-8 h-8 rounded bg-slate-950 flex items-center justify-center border ${isOptActive ? 'border-amber-400/40' : 'border-slate-800'}">
+                  <i data-lucide="palette" class="w-4 h-4 ${isOptActive ? 'text-amber-300' : 'text-slate-400'}"></i>
+                </div>
+                <h4 class="font-bold text-sm ${isOptActive ? 'text-white' : 'text-slate-200'}">${opt.title}</h4>
+              </div>
+              <p class="text-xs text-slate-300 mb-2">${opt.description}</p>
+              <div class="text-[11px] text-amber-300/85 italic flex items-center gap-1">
+                <i data-lucide="mic" class="w-3 h-3 shrink-0"></i> ${opt.voiceCmd}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        contentContainer.innerHTML = `
+          <!-- 1. CARD PRINCIPAL -->
+          <div class="max-w-5xl mx-auto rounded-3xl overflow-hidden border border-slate-700/70 bg-black/70 backdrop-blur-xl shadow-2xl">
+            <div class="px-6 sm:px-8 pt-8 pb-6">
+              <span class="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-500/30 mb-3">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> ${v.badge} • Studio Inovador 360
+              </span>
+              <h1 class="text-4xl md:text-6xl font-black text-white tracking-tight">${v.heroTitleHtml}</h1>
+            </div>
+            <div class="relative w-full h-[300px] sm:h-[420px] md:h-[500px] border-y border-white/10">
+              <img src="${v.bgImage}" alt="${v.cardTitle}" class="w-full h-full object-cover object-center" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+              <div class="absolute bottom-4 left-6 right-6 flex flex-wrap items-center justify-between gap-2">
+                <span class="px-3 py-1 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-xs font-semibold text-white">${v.subtitle}</span>
+                <span class="px-3 py-1 rounded-full bg-amber-500/20 backdrop-blur-md border border-amber-400/30 text-xs font-semibold text-amber-200">IA Soberana • Comando por Voz</span>
+              </div>
+            </div>
+            <div class="px-6 sm:px-8 py-6 bg-black/55 space-y-2">
+              <p class="text-lg md:text-xl text-zinc-200 font-light italic">&ldquo;${v.slogan}&rdquo;</p>
+              <p class="text-sm md:text-base text-slate-300 leading-relaxed">${v.description}</p>
+            </div>
+          </div>
+
+          <!-- 2. 3 CARDS DE KPIs -->
+          <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">${kpisHtml}</div>
+
+          <!-- 3. SIMULADOR INTERATIVO B2B -->
+          <div class="grid lg:grid-cols-12 gap-8 items-start">
+            <div class="lg:col-span-5 relative group">
+              <div class="relative bg-slate-900 border border-slate-800 rounded-[2rem] overflow-hidden shadow-2xl h-[860px] w-full flex items-center justify-center">
+                ${!state.hasScanned ? `
+                  <div class="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-900/95 backdrop-blur-md p-6 sm:p-8 text-center overflow-y-auto">
+                    <div class="w-16 h-16 rounded-full bg-amber-500/10 flex items-center justify-center mb-4 border border-amber-500/30">
+                      <i data-lucide="scan-line" class="w-8 h-8 text-amber-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">${sim.uploadTitle}</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm mb-4 max-w-xs">${sim.uploadDesc}</p>
+
+                    <div class="w-full max-w-xs mb-4 bg-blue-500/10 border border-blue-500/20 rounded-xl p-3 text-left">
+                      <h4 class="text-blue-400 text-[10px] font-bold uppercase tracking-widest mb-2 flex items-center gap-1">
+                        <i data-lucide="info" class="w-3 h-3"></i> Requisitos da Captura
+                      </h4>
+                      <ul class="text-xs text-slate-300 space-y-1.5">
+                        ${sim.requirements.map((r) => `<li class="flex items-start gap-1.5"><i data-lucide="check-circle-2" class="w-3.5 h-3.5 shrink-0 mt-0.5 text-amber-400"></i><span><strong>${r.title}:</strong> ${r.text}</span></li>`).join('')}
+                      </ul>
+                    </div>
+
+                    <div id="sim-lgpd-toggle" class="flex items-start gap-3 w-full max-w-xs mb-4 bg-emerald-500/10 border border-emerald-500/20 p-3 rounded-xl text-left cursor-pointer hover:bg-emerald-500/20 transition-colors">
+                      <div class="w-5 h-5 rounded border shrink-0 flex items-center justify-center mt-0.5 ${state.lgpdAccepted ? 'bg-emerald-500 border-emerald-500' : 'bg-slate-900 border-slate-600'}">
+                        ${state.lgpdAccepted ? '<i data-lucide="check" class="w-3 h-3 text-slate-950"></i>' : ''}
+                      </div>
+                      <div>
+                        <h4 class="text-emerald-400 text-[10px] font-bold uppercase tracking-widest mb-1">Termo LGPD 100%</h4>
+                        <p class="text-slate-300 text-xs leading-tight">Autorizo simular nesta imagem. <strong>Os dados são apagados instantaneamente ao fechar.</strong></p>
+                      </div>
+                    </div>
+
+                    <div class="flex flex-col gap-3 w-full max-w-xs">
+                      <button id="sim-demo-btn" type="button" ${!state.lgpdAccepted ? 'disabled' : ''} class="w-full rounded-xl bg-gradient-to-r ${v.accentGradient} text-slate-950 font-bold py-3.5 px-4 text-sm flex items-center justify-center gap-2 ${!state.lgpdAccepted ? 'opacity-50 cursor-not-allowed grayscale' : 'hover:opacity-95 shadow-lg'}">
+                        <i data-lucide="camera" class="w-4 h-4"></i> Simular com Cena de Exemplo
+                      </button>
+                      <label class="w-full rounded-xl border border-slate-700 bg-slate-800/60 text-slate-200 py-3.5 px-4 text-sm font-semibold flex items-center justify-center gap-2 ${state.lgpdAccepted ? 'cursor-pointer hover:bg-slate-800' : 'opacity-50 cursor-not-allowed'}">
+                        <i data-lucide="upload" class="w-4 h-4"></i> Enviar Foto Real
+                        <input id="sim-main-file" type="file" accept="image/*" class="hidden" ${!state.lgpdAccepted ? 'disabled' : ''} />
+                      </label>
+                      <label class="w-full rounded-xl border border-amber-500/30 bg-amber-950/30 text-amber-200 py-3 px-4 text-xs font-semibold flex items-center justify-center gap-2 ${state.lgpdAccepted ? 'cursor-pointer hover:bg-amber-950/50' : 'opacity-50 cursor-not-allowed'}">
+                        <i data-lucide="image-plus" class="w-4 h-4"></i> ${state.refImage ? 'Referência Externa Carregada ✓' : sim.externalRefLabel}
+                        <input id="sim-ref-file" type="file" accept="image/*" class="hidden" ${!state.lgpdAccepted ? 'disabled' : ''} />
+                      </label>
+                      <div class="mt-2 p-3 bg-amber-500/10 border border-amber-500/20 rounded-xl text-left">
+                        <h4 class="text-amber-400 text-[10px] font-bold uppercase tracking-widest mb-1">${sim.policyTitle}</h4>
+                        <p class="text-amber-200/80 text-[11px] leading-relaxed">${sim.policyText}</p>
+                      </div>
+                    </div>
+                  </div>
+                ` : `
+                  <div class="relative w-full h-full">
+                    <img src="${state.uploadedImage || v.bgImage}" alt="${v.cardTitle}" class="w-full h-full object-cover object-center" />
+                    <div class="absolute top-4 left-4 right-4 flex items-center justify-between gap-2 z-10">
+                      <div class="flex gap-2">
+                        <span class="bg-black/70 backdrop-blur px-3 py-1.5 rounded text-[10px] font-bold text-white uppercase tracking-widest border border-white/10">Nexus Studio 360</span>
+                        ${state.refImage ? '<span class="bg-amber-500/80 backdrop-blur px-2.5 py-1.5 rounded text-[10px] font-bold text-black uppercase">Ref. Externa Ativa</span>' : ''}
+                      </div>
+                      <button id="sim-reset-btn" type="button" class="bg-black/75 hover:bg-black text-slate-200 px-3 py-1.5 rounded text-[10px] font-bold uppercase border border-white/15 flex items-center gap-1.5">
+                        <i data-lucide="rotate-ccw" class="w-3 h-3"></i> Nova Foto
+                      </button>
+                    </div>
+                    ${selectedOpt ? `
+                      <div class="absolute bottom-4 left-4 right-4 z-10 p-3.5 rounded-2xl bg-black/80 backdrop-blur-md border border-white/15">
+                        <div class="text-[10px] font-bold uppercase tracking-widest text-amber-300 mb-0.5">Simulação Ativa • ${selectedOpt.title}</div>
+                        <div class="text-xs text-slate-200 italic flex items-center gap-1.5"><i data-lucide="mic" class="w-3.5 h-3.5 text-amber-400"></i> ${selectedOpt.voiceCmd}</div>
+                      </div>
+                    ` : ''}
+                  </div>
+                `}
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col justify-center h-full space-y-6">
+              <div class="bg-slate-900/90 border border-amber-500/20 rounded-2xl px-8 py-6 text-center shadow-lg">
+                <h2 class="text-2xl md:text-3xl font-bold text-white mb-2">${sim.simulatorTitle}</h2>
+                <p class="text-sm text-slate-300">${sim.simulatorSubtitle}</p>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">${optionsHtml}</div>
+              <div class="p-5 rounded-2xl bg-slate-900/85 border border-amber-500/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="space-y-2">
+                  <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-300">
+                    <i data-lucide="mic" class="w-4 h-4"></i> Comandos Naturais por Voz • ${v.cardTitle}
+                  </div>
+                  <div class="flex flex-wrap gap-2">
+                    ${v.voiceExamples.map((ex) => `<span class="px-3 py-1 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-200">${ex}</span>`).join('')}
+                  </div>
+                </div>
+                <a href="https://wa.me/5551999029371?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Studio%20Inovador%20360%20-%20${encodeURIComponent(v.cardTitle)}." target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 text-black font-extrabold text-sm hover:brightness-110 transition shrink-0">
+                  Falar no WhatsApp <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. CARD ESPECIAL DE DESTAQUE -->
+          <div class="max-w-5xl mx-auto">
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-900/40 via-purple-900/20 to-black border border-purple-500/30 p-1">
+              <div class="relative bg-slate-950/85 backdrop-blur-xl rounded-[22px] p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-[0_0_50px_rgba(168,85,247,0.15)]">
+                <div class="w-24 h-24 rounded-full bg-gradient-to-br ${v.accentGradient} flex items-center justify-center shadow-lg shrink-0">
+                  <i data-lucide="zap" class="w-12 h-12 text-slate-950"></i>
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                  <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-500/10 border border-purple-500/30 text-purple-300 text-[10px] font-bold uppercase tracking-widest mb-4">
+                    <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i> ${v.specialHighlight.badge}
+                  </div>
+                  <h3 class="text-2xl md:text-3xl font-black text-white mb-4">${v.specialHighlight.title}</h3>
+                  <p class="text-slate-300 text-sm leading-relaxed">${v.specialHighlight.description}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. INFRAESTRUTURA TECNOLÓGICA -->
+          <div class="max-w-4xl mx-auto">
+            <div class="bg-slate-900/95 border border-slate-700 rounded-2xl p-8">
+              <h4 class="text-base font-bold uppercase tracking-widest text-slate-300 mb-8 flex items-center justify-center gap-2">
+                <i data-lucide="box" class="w-5 h-5 text-slate-400"></i> Infraestrutura Tecnológica
+              </h4>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="flex flex-col items-center text-center bg-orange-500/10 border border-orange-500/20 rounded-2xl p-6">
+                  <div class="w-16 h-16 bg-orange-500/20 rounded-2xl flex items-center justify-center mb-4 border border-orange-500/30"><i data-lucide="cpu" class="w-8 h-8 text-orange-400"></i></div>
+                  <div class="text-base font-black text-white mb-1">AWS SageMaker</div>
+                  <div class="text-sm text-orange-300/80 font-medium mb-1">GPU Inferência</div>
+                  <div class="text-xs text-orange-200/50">A nuvem mais avançada do mundo</div>
+                </div>
+                <div class="flex flex-col items-center text-center bg-blue-500/10 border border-blue-500/20 rounded-2xl p-6">
+                  <div class="w-16 h-16 bg-blue-500/20 rounded-2xl flex items-center justify-center mb-4 border border-blue-500/30"><i data-lucide="layers" class="w-8 h-8 text-blue-400"></i></div>
+                  <div class="text-base font-black text-white mb-1">${v.infraMiddle.title}</div>
+                  <div class="text-sm text-blue-300/80 font-medium mb-1">${v.infraMiddle.sub}</div>
+                  <div class="text-xs text-blue-200/50">${v.infraMiddle.desc}</div>
+                </div>
+                <div class="flex flex-col items-center text-center bg-emerald-500/10 border border-emerald-500/20 rounded-2xl p-6">
+                  <div class="w-16 h-16 bg-emerald-500/20 rounded-2xl flex items-center justify-center mb-4 border border-emerald-500/30"><i data-lucide="shield-check" class="w-8 h-8 text-emerald-400"></i></div>
+                  <div class="text-base font-black text-white mb-1">LGPD Compliant</div>
+                  <div class="text-sm text-emerald-300/80 font-medium mb-1">Zero Retenção</div>
+                  <div class="text-xs text-emerald-200/50">Privacidade garantida por lei</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+
+        const lgpdBtn = document.getElementById('sim-lgpd-toggle');
+        if (lgpdBtn) lgpdBtn.addEventListener('click', () => { state.lgpdAccepted = !state.lgpdAccepted; renderVertical(); });
+
+        const demoBtn = document.getElementById('sim-demo-btn');
+        if (demoBtn) demoBtn.addEventListener('click', () => {
+          state.uploadedImage = null;
+          state.hasScanned = true;
+          state.activeOptionId = sim.options[0].id;
+          renderVertical();
+        });
+
+        const mainFile = document.getElementById('sim-main-file');
+        if (mainFile) mainFile.addEventListener('change', (e) => {
+          if (e.target.files && e.target.files[0]) {
+            state.uploadedImage = URL.createObjectURL(e.target.files[0]);
+            state.hasScanned = true;
+            state.activeOptionId = sim.options[0].id;
+            renderVertical();
+          }
+        });
+
+        const refFile = document.getElementById('sim-ref-file');
+        if (refFile) refFile.addEventListener('change', (e) => {
+          if (e.target.files && e.target.files[0]) {
+            state.refImage = URL.createObjectURL(e.target.files[0]);
+            renderVertical();
+          }
+        });
+
+        const resetBtn = document.getElementById('sim-reset-btn');
+        if (resetBtn) resetBtn.addEventListener('click', () => {
+          state.hasScanned = false;
+          state.activeOptionId = null;
+          renderVertical();
+        });
+
+        contentContainer.querySelectorAll('.sim-opt-card').forEach((card) => {
+          card.addEventListener('click', () => {
+            if (!state.hasScanned) return;
+            state.activeOptionId = card.getAttribute('data-opt');
+            renderVertical();
+          });
+        });
+
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      function renderAll() {
+        renderHub();
+        renderVertical();
+        if (window.lucide) window.lucide.createIcons();
+      }
+
+      renderAll();
+    })();
+  </script>
+
+  <!-- SALVAGUARDA INSTITUCIONAL & MARCO DE CONFORMIDADE JURÍDICA -->
+  <section class="py-12 px-6 border-t border-amber-500/25 bg-black/95 relative">
+    <div class="max-w-6xl mx-auto rounded-3xl border border-amber-500/40 bg-gradient-to-br from-black via-black/95 to-amber-950/20 p-8 sm:p-10 shadow-2xl relative overflow-hidden">
+      <div class="absolute -top-10 -right-10 w-48 h-48 bg-amber-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      
+      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-6 border-b border-amber-500/20 mb-6">
+        <div class="flex items-center space-x-3">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <span class="text-xs font-mono font-bold tracking-widest text-amber-300 uppercase block">Salvaguarda Institucional & Marco de Conformidade</span>
+            <h4 class="text-lg sm:text-xl font-black text-white">Proteção Jurídica & Responsabilidade Operacional</h4>
+          </div>
+        </div>
+        <span class="px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 font-mono text-[10px] uppercase tracking-wider font-bold">
+          PROTOCOLO TEC-69042-BR
+        </span>
+      </div>
+
+      <div class="space-y-4 text-xs sm:text-sm text-white/90 leading-relaxed font-normal">
+        <p>
+          <strong class="text-amber-300">1. Natureza Tecnológica & Suporte à Decisão:</strong> A <em>Nexus Tecnologia e Inovação</em> atua exclusivamente como desenvolvedora e licenciadora de infraestrutura de software, inteligência artificial e interfaces computacionais. Todas as análises, sequenciamentos industriais, projeções, triagens e métricas geradas por nossas soluções constituem ferramentas de <strong>suporte e auxílio à decisão humana</strong>. A validação técnica final e a responsabilidade operacional, clínica, farmacêutica, médica, jurídica, comercial e contábil pertencem de forma soberana e intransferível aos diretores técnicos e profissionais legalmente habilitados da organização contratante.
+        </p>
+        <p>
+          <strong class="text-amber-300">2. Soberania de Dados & Conformidade LGPD:</strong> Nossos sistemas são operados sob rígidos padrões de sigilo corporativo e criptografia de ponta a ponta, em total observância à Lei Geral de Proteção de Dados (<em>Lei nº 13.709/2018 - LGPD</em>). Nenhuma informação confidencial, histórico de atendimento ou prontuário é compartilhado ou exposto a modelos ou repositórios públicos.
+        </p>
+        <p>
+          <strong class="text-amber-300">3. Propriedade Intelectual & Segurança Contratual:</strong> Marcas, arquiteturas neurais, códigos-fonte e avatares constituem propriedade intelectual exclusiva protegida pelas <em>Leis nº 9.609/1998 e 9.279/1996</em>. A prestação de serviços é formalizada via contrato de fornecimento com emissão regular de Notas Fiscais sob o CNPJ 69.042.151/0001-09.
+        </p>
+      </div>
+
+      <div class="mt-6 pt-4 border-t border-amber-500/15 flex flex-wrap items-center justify-between text-[11px] font-mono text-white/60 gap-2">
+        <span>STATUS: BLINDAGEM ATIVA • CNPJ 69.042.151/0001-09</span>
+        <span class="text-amber-300">SEDE: MATO LEITÃO, RS, BRASIL</span>
+      </div>
+    </div>
+  </section>
+
+    <footer id="contato" class="border-t border-amber-500/30 bg-black/95 py-16 px-6 text-sm text-white backdrop-blur-md">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- LOGO CENTRALIZADO ACIMA DOS TEXTOS -->
+      <div class="flex justify-center mb-10 text-center">
+        <a href="/" class="flex flex-col sm:flex-row items-center justify-center gap-4 group">
+          <div class="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-2xl overflow-hidden border-2 border-amber-400/40 shadow-[0_0_35px_rgba(245,158,11,0.55)] group-hover:scale-105 transition-all duration-300 shrink-0">
+            <img src="/favicon.png" alt="Emblema Oficial Nexus Tecnologia" class="w-full h-full object-cover" />
+          </div>
+          <img 
+            src="/nexus_logo_tecnologia.png" 
+            alt="Nexus Tecnologia & Inovação" 
+            class="h-24 sm:h-28 md:h-36 w-auto object-contain drop-shadow-[0_0_40px_rgba(245,158,11,0.65)] group-hover:scale-105 transition-all duration-300"
+          />
+        </a>
+      </div>
+
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12 items-stretch">
+        
+        <!-- CARD 1: DADOS CORPORATIVOS & CNPJ -->
+        <div class="bg-zinc-950/80 border border-amber-500/30 rounded-2xl p-7 flex flex-col justify-between h-full hover:border-amber-400/60 hover:shadow-amber-500/10 transition-all duration-300 shadow-xl shadow-black/40 backdrop-blur-md group">
+          <div>
+            <div class="flex items-center space-x-3 mb-4 pb-3 border-b border-amber-500/20">
+              <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:bg-amber-500/20 transition-colors">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <span class="text-base font-bold text-white tracking-wide">Dados Corporativos &amp; CNPJ</span>
+            </div>
+            <div class="space-y-2.5 text-xs font-mono">
+              <p class="text-amber-300 font-black text-base tracking-wider">IVONI SEVERO SCHUH</p>
+              <p class="text-white font-bold text-xs sm:text-sm">
+                CNPJ: <span class="text-amber-400 font-mono font-black text-sm tracking-wider">69.042.151/0001-09</span> • <span class="text-emerald-400 font-semibold">Ativo</span>
+              </p>
+              <p class="text-white/85 text-xs">Sede Administrativa: Mato Leit&atilde;o, RS &bull; Brasil</p>
+              <p class="text-white/90 text-xs pt-1">Domínio Oficial: <strong class="text-amber-300">nexustecnologiaeinovacao.com.br</strong></p>
+            </div>
+          </div>
+          <div class="mt-6 pt-3 border-t border-amber-500/15 flex items-center gap-2 text-xs text-white/70">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+            <span>Situação Cadastral Regular na Receita Federal</span>
+          </div>
+        </div>
+
+        <!-- CARD 2: TECNOLOGIA & INOVAÇÃO -->
+        <div class="bg-zinc-950/80 border border-amber-500/30 rounded-2xl p-7 flex flex-col justify-between h-full hover:border-amber-400/60 hover:shadow-amber-500/10 transition-all duration-300 shadow-xl shadow-black/40 backdrop-blur-md group">
+          <div>
+            <div class="flex items-center space-x-3 mb-4 pb-3 border-b border-amber-500/20">
+              <div class="w-9 h-9 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 group-hover:bg-amber-500/20 transition-colors">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <span class="text-base font-bold text-white tracking-wide">Tecnologia &amp; Inovação</span>
+            </div>
+            <p class="text-sm text-white/90 leading-relaxed font-normal mb-3">
+              Soluções práticas em tecnologia e inteligência artificial para o seu negócio. Arquitetura soberana, desenvolvimento sob medida e aceleração corporativa.
+            </p>
+            <p class="text-xs text-white/70">Unidade operacional de software sob a Lei Brasileira.</p>
+          </div>
+          <div class="mt-6 pt-3 border-t border-amber-500/15 flex items-center gap-2 text-xs text-amber-300/85 font-mono">
+            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse shrink-0"></span>
+            <span>Inteligência Artificial &amp; Software Sob Medida</span>
+          </div>
+        </div>
+
+      </div>
+
+          <!-- ASSINATURA INSTITUCIONAL NEXUS HOLDING GROUP -->
+      <div class="max-w-4xl mx-auto mb-10 pt-8 border-t border-amber-500/20 flex flex-col sm:flex-row items-center justify-center gap-5 text-center sm:text-left">
+        <a href="https://nexusholdinggroup.com.br" target="_blank" rel="noopener noreferrer" class="group relative w-full max-w-md sm:w-[420px] h-36 sm:h-40 rounded-2xl overflow-hidden border border-blue-500/45 bg-[#04091a] hover:border-blue-400 transition-all duration-300 shadow-[0_0_35px_rgba(37,99,235,0.3)] shrink-0">
+          <img src="/images/banner-nexus-holding-original.jpg" alt="Nexus Holding Group" class="w-full h-full object-cover object-[50%_42%] group-hover:scale-105 transition-transform duration-500" />
+        </a>
+        <div class="space-y-1.5">
+          <span class="text-[11px] font-mono font-bold uppercase tracking-widest text-amber-300 block">Ecossistema Corporativo</span>
+          <p class="text-sm sm:text-base font-extrabold text-white">Uma empresa do grupo <span class="text-blue-400">Nexus Holding Group</span></p>
+          <div class="pt-3">
+            <a href="https://nexusholdinggroup.com.br" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500/15 border border-amber-400/50 text-xs font-extrabold text-amber-300 hover:bg-amber-500/25 hover:text-white transition-all shadow-md">
+              <span>Acessar &bull; nexusholdinggroup.com.br</span>
+              <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+<div class="max-w-7xl mx-auto pt-8 border-t border-amber-500/30 flex flex-col sm:flex-row items-center justify-between text-xs text-white gap-4">
+      <span>© 2026 Nexus Tecnologia e Inovação. Todos os direitos reservados.</span>
+      <div class="flex items-center gap-3.5">
+        <a href="https://www.facebook.com/profile.php?id=61597932190101" target="_blank" rel="noopener noreferrer" aria-label="Facebook Nexus Tecnologia e Inovação" title="Facebook" class="w-9 h-9 rounded-xl border border-amber-500/30 bg-zinc-950/90 hover:border-[#1877F2]/70 hover:bg-[#1877F2]/15 flex items-center justify-center transition-all hover:scale-110">
+          <svg class="w-5 h-5 text-[#1877F2]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/nexustecnologiaeinovacao.br/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Nexus Tecnologia e Inovação" title="Instagram" class="w-9 h-9 rounded-xl border border-amber-500/30 bg-zinc-950/90 hover:border-[#E1306C]/70 hover:bg-[#E1306C]/15 flex items-center justify-center transition-all hover:scale-110">
+          <svg class="w-5 h-5 text-[#E1306C]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/ivoni-severo-schuh-0b759a42b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Ivoni Severo Schuh - Nexus Tecnologia e Inovação" title="LinkedIn" class="w-9 h-9 rounded-xl border border-amber-500/30 bg-zinc-950/90 hover:border-[#0A66C2]/70 hover:bg-[#0A66C2]/15 flex items-center justify-center transition-all hover:scale-110">
+          <svg class="w-5 h-5 text-[#0A66C2]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/@NexusInovacao" target="_blank" rel="noopener noreferrer" aria-label="YouTube Nexus Inovação" title="YouTube" class="w-9 h-9 rounded-xl border border-amber-500/30 bg-zinc-950/90 hover:border-[#FF0000]/70 hover:bg-[#FF0000]/15 flex items-center justify-center transition-all hover:scale-110">
+          <svg class="w-5 h-5 text-[#FF0000]" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+      </div>
+      <div class="flex items-center space-x-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+        <span class="text-white font-bold">Padrão Nexus Exclusive • Ativo em Produção</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
+
